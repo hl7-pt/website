@@ -1,18 +1,18 @@
 <header class="site-header">
     <div class="container header-inner">
-        <a class="brand" href="{{ '/' | relative_url }}">HL7 Portugal</a>
+        <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/logo-hl7pt.png' | relative_url }}" alt="HL7 Portugal, página inicial" width="622" height="412"></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
         <nav id="menu-principal" class="site-nav" aria-label="Principal">
             <ul>
-                <li><a href="{{ '/' | relative_url }}">Intro</a></li>
                 <li class="has-submenu">
-                    <a href="#">HL7 Portugal</a>
+                    <a href="{{ '/pages/o-que-fazemos/' | relative_url }}">HL7 Portugal</a>
                     <ul class="submenu">
                         <li><a href="{{ '/pages/o-que-fazemos/' | relative_url }}">O que fazemos</a></li>
                         <li><a href="{{ '/pages/anuidades/' | relative_url }}">Anuidades</a></li>
                         <li><a href="{{ '/pages/vantagens-testemunhos/' | relative_url }}">Vantagens</a></li>
                         <li><a href="{{ '/pages/direcao/' | relative_url }}">Direção</a></li>
                         <li><a href="{{ '/pages/regulamento-interno/' | relative_url }}">Regulamento interno</a></li>
+                        <li><a href="{{ '/pages/associacao/' | relative_url }}">Área de sócios</a></li>
                     </ul>
                 </li>
                 <li><a href="{{ '/pages/noticias/' | relative_url }}">Notícias</a></li>
@@ -32,7 +32,7 @@
                         </li>
                     </ul>
                 </li>
-                <li><a href="{{ '/pages/associacao/' | relative_url }}">Associação</a></li>
+                <li class="nav-cta"><a href="https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Tornar-me sócio</a></li>
             </ul>
         </nav>
     </div>

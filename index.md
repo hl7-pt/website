@@ -30,7 +30,6 @@ description: >-
 
 <section class="container home-hero" aria-labelledby="home-title">
   <div class="home-hero-text">
-    <img class="home-hero-logo" src="{{ '/assets/images/affiliate.png' | relative_url }}" alt="HL7 Portugal" width="793" height="592">
     <h1 id="home-title">Sistemas de saúde que falam a mesma língua.</h1>
     <p class="home-lead">A HL7 Portugal promove os padrões HL7 e FHIR em Portugal, com formação, grupos de trabalho e recursos técnicos abertos à comunidade.</p>
     <div class="home-actions">
@@ -104,11 +103,11 @@ description: >-
     <h2 id="home-news">Notícias</h2>
     <a href="{{ '/pages/noticias/' | relative_url }}">Todas as notícias</a>
   </div>
-  <ol class="home-news">
+  <ol class="news-list">
     {% for post in site.posts limit: 4 %}
-      <li class="home-news-item{% if post.image %} has-image{% endif %}">
+      <li class="news-item{% if post.image %} has-image{% endif %}">
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time>
-        <div class="home-news-body">
+        <div class="news-body">
           <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
           {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncate: 150 }}</p>{% endif %}
         </div>

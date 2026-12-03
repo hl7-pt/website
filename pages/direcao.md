@@ -16,9 +16,9 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
   <div class="member-grid">
     {% for membro in site.data.direcao.nova.direcao %}
       <article class="member-card">
-        <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="Foto de {{ membro.nome }}" loading="lazy">
+        <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="" loading="lazy">
         <h3>{{ membro.nome }}</h3>
-        <p><strong>Cargo:</strong> {{ membro.cargo }}</p>
+        <p>{{ membro.cargo }}</p>
         {% if membro.linkedin %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         {% endif %}
@@ -30,9 +30,9 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
   <div class="member-grid">
     {% for membro in site.data.direcao.nova.conselho_fiscal %}
       <article class="member-card">
-        <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="Foto de {{ membro.nome }}" loading="lazy">
+        <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="" loading="lazy">
         <h3>{{ membro.nome }}</h3>
-        <p><strong>Cargo:</strong> {{ membro.cargo }}</p>
+        <p>{{ membro.cargo }}</p>
         {% if membro.linkedin %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         {% endif %}
@@ -44,9 +44,9 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
   <div class="member-grid">
     {% for membro in site.data.direcao.nova.mesa_assembleia_geral %}
       <article class="member-card">
-        <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="Foto de {{ membro.nome }}" loading="lazy">
+        <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="" loading="lazy">
         <h3>{{ membro.nome }}</h3>
-        <p><strong>Cargo:</strong> {{ membro.cargo }}</p>
+        <p>{{ membro.cargo }}</p>
         {% if membro.linkedin %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         {% endif %}

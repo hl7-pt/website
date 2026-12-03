@@ -9,6 +9,7 @@ tags:
 - digitalhealth
 - fhir
 - hl7portugal
+image: assets/images/posts/linkedin-2026-04-24-ainda-nao-es-membro-hl7-portugal.jpg
 ---
 
 Ainda não és membro HL7 Portugal?  

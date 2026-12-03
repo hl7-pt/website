@@ -12,6 +12,7 @@ tags:
 - hl7
 - interoperabilidade
 - saúdedigital
+image: assets/images/posts/linkedin-2026-04-18-curso-hl7-fhir-fundamentos-9-edicao.jpg
 ---
 
 A interoperabilidade em saúde assume um papel cada vez mais central na transição digital, exigindo profissionais preparados nos principais standards do setor.  

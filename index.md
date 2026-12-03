@@ -17,7 +17,7 @@ description: >-
   "description": "Associação portuguesa dedicada à interoperabilidade em saúde com padrões abertos HL7 e FHIR.",
   "email": "geral@hl7.pt",
   "sameAs": [
-    "https://www.linkedin.com/company/hl7-portugal"
+    "https://www.linkedin.com/company/hl7portugal"
   ]
 }
 </script>

@@ -4,11 +4,11 @@ nova:
   direcao:
     - nome: João Almeida
       cargo: Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/joaofilipealmeida/"
       foto: /assets/images/direcao/Foto_Lkdin-e1684159906458.jpg
     - nome: João Magalhães
       cargo: Vice-Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/joaocarlosmagalhaes/"
       foto: /assets/images/direcao/PHOTO-2023-03-09-22-03-50.jpg
     - nome: Liliana Correia
       cargo: Tesoureira
@@ -22,7 +22,7 @@ nova:
   conselho_fiscal:
     - nome: António Martins
       cargo: Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/digiplan/"
       foto: assets/images/direcao/Profissional_Antonio-1.jpg
     - nome: Carlos Sousa
       cargo: Vogal
@@ -30,7 +30,7 @@ nova:
       foto: assets/images/direcao/Carlos-Sousa.jpg
     - nome: Vitor Costa
       cargo: Vogal
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/vnmcosta/"
       foto: /assets/images/direcao/PHOTO-2023-03-09-15-03-03-e1684159857218.jpg
   mesa_assembleia_geral:
     - nome: Tiago Costa
@@ -39,11 +39,11 @@ nova:
       foto: /assets/images/direcao/PHOTO-2023-03-09-14-59-55.jpg
     - nome: André Mota
       cargo: Vice-Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/andremoah/"
       foto: /assets/images/direcao/PHOTO-2023-03-18-16-49-03-e1684159980812.jpg
     - nome: Ricardo Correia
       cargo: Secretário
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/ricardojccorreia/"
       foto: assets/images/direcao/Ricardo-Correia.png
 
 antiga:
@@ -51,7 +51,7 @@ antiga:
   membros:
     - nome: João Almeida
       cargo: Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/joaofilipealmeida/"
       foto: /assets/images/direcao/Foto_Lkdin-e1684159906458.jpg
     - nome: Joana Cunha
       cargo: Vice-Presidente
@@ -59,7 +59,7 @@ antiga:
       foto: assets/images/direcao/joana-cunha (1).jpg
     - nome: Vitor Costa
       cargo: Tesoureiro
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/vnmcosta/"
       foto: /assets/images/direcao/PHOTO-2023-03-09-15-03-03-e1684159857218.jpg
     - nome: Sara Caçador
       cargo: Secretário
@@ -67,11 +67,11 @@ antiga:
       foto: assets/images/direcao/PHOTO-2023-03-10-10-33-09-e1684160019456.jpg
     - nome: João Magalhães
       cargo: Vogal
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/joaocarlosmagalhaes/"
       foto: /assets/images/direcao/PHOTO-2023-03-09-22-03-50.jpg
     - nome: António Martins
       cargo: Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/digiplan/"
       foto: assets/images/direcao/Profissional_Antonio-1.jpg
     - nome: Carlos Sousa
       cargo: Vogal
@@ -87,11 +87,11 @@ antiga:
       foto: /assets/images/direcao/PHOTO-2023-03-09-14-59-55.jpg
     - nome: André Mota
       cargo: Vice-Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/andremoah/"
       foto: /assets/images/direcao/PHOTO-2023-03-18-16-49-03-e1684159980812.jpg
     - nome: Ricardo Correia
       cargo: Secretário
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/ricardojccorreia/"
       foto: assets/images/direcao/Ricardo-Correia.png
 
 sample_menor:
@@ -99,7 +99,7 @@ sample_menor:
   membros:
     - nome: António Martins
       cargo: Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/digiplan/"
       foto: /assets/images/direcao/Foto_Lkdin-e1684159906458.jpg
     - nome: Joana Cunha
       cargo: Vice-Presidente
@@ -107,7 +107,7 @@ sample_menor:
       foto: assets/images/direcao/joana-cunha (1).jpg
     - nome: Vitor Costa
       cargo: Tesoureiro
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/vnmcosta/"
       foto: /assets/images/direcao/PHOTO-2023-03-09-15-03-03-e1684159857218.jpg
     - nome: Sara Caçador
       cargo: Secretário
@@ -115,11 +115,11 @@ sample_menor:
       foto: assets/images/direcao/PHOTO-2023-03-10-10-33-09-e1684160019456.jpg
     - nome: João Magalhães
       cargo: Vogal
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/joaocarlosmagalhaes/"
       foto: /assets/images/direcao/PHOTO-2023-03-09-22-03-50.jpg
     - nome: António Martins
       cargo: Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/digiplan/"
       foto: assets/images/direcao/Profissional_Antonio-1.jpg
     - nome: Carlos Sousa
       cargo: Vogal
@@ -135,9 +135,9 @@ sample_menor:
       foto: /assets/images/direcao/PHOTO-2023-03-09-14-59-55.jpg
     - nome: André Mota
       cargo: Vice-Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/andremoah/"
       foto: /assets/images/direcao/PHOTO-2023-03-18-16-49-03-e1684159980812.jpg
     - nome: Ricardo Correia
       cargo: Secretário
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/ricardojccorreia/"
       foto: assets/images/direcao/Ricardo-Correia.png

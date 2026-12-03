@@ -6,14 +6,20 @@ title: Intro
 <section class="container hero">
   <h1>HL7 Portugal</h1>
   <p>Apoiar a comunidade HL7 em prol da saúde.</p>
-  <div class="carousel" aria-label="Destaques de inscrição e vantagens">
+  <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Destaques de inscrição e vantagens">
     {% for item in site.data.carousel %}
-      <article class="carousel-slide{% if forloop.first %} active{% endif %}">
+      <article class="carousel-slide{% if forloop.first %} active{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} de {{ forloop.length }}">
         <h2>{{ item.titulo }}</h2>
         <p>{{ item.texto }}</p>
         <a class="btn" href="{{ item.cta_link | relative_url }}">{{ item.cta_texto }}</a>
       </article>
     {% endfor %}
+    <div class="carousel-controls" role="group" aria-label="Controlos dos destaques">
+      <button class="carousel-previous" type="button" aria-label="Destaque anterior"><span aria-hidden="true">‹</span></button>
+      <span class="carousel-status" aria-live="polite" aria-atomic="true">1 / {{ site.data.carousel | size }}</span>
+      <button class="carousel-next" type="button" aria-label="Próximo destaque"><span aria-hidden="true">›</span></button>
+      <button class="carousel-pause" type="button" aria-label="Pausar rotação automática">Pausar</button>
+    </div>
   </div>
 </section>
 

@@ -30,7 +30,7 @@ description: >-
 
 <section class="container home-hero" aria-labelledby="home-title">
   <div class="home-hero-text">
-    <h1 id="home-title">Sistemas de saúde que falam a mesma língua.</h1>
+    <h1 id="home-title">Saúde que fala a mesma língua.</h1>
     <p class="home-lead">A HL7 Portugal promove os padrões HL7 e FHIR em Portugal, com formação, grupos de trabalho e recursos técnicos abertos à comunidade.</p>
     <div class="home-actions">
       <a class="home-btn home-btn-primary" href="{{ cta_socio.link }}" target="_blank" rel="noopener noreferrer">Tornar-me sócio</a>
@@ -109,7 +109,7 @@ description: >-
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time>
         <div class="news-body">
           <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-          {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncate: 150 }}</p>{% endif %}
+          {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip_emoji | truncate: 150 }}</p>{% endif %}
         </div>
         {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
       </li>

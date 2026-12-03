@@ -13,7 +13,7 @@ tags:
 - ihe
 - interoperabilidade
 - saúdedigital
-image: assets/images/posts/linkedin-2026-03-27-hl7-portugal-no-ihe-connectathon.jpg
+image: /assets/images/posts/linkedin-2026-03-27-hl7-portugal-no-ihe-connectathon.jpg
 ---
 
 🌍 HL7 Portugal presente no IHE Connectathon!

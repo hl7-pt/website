@@ -100,7 +100,7 @@ sample_menor:
     - nome: António Martins
       cargo: Presidente
       linkedin: "https://www.linkedin.com/in/digiplan/"
-      foto: /assets/images/direcao/Foto_Lkdin-e1684159906458.jpg
+      foto: assets/images/direcao/Profissional_Antonio-1.jpg
     - nome: Joana Cunha
       cargo: Vice-Presidente
       linkedin: ""

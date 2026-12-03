@@ -5,7 +5,7 @@ permalink: /pages/direcao/
 description: >-
   Conheça a composição atual e histórica da Direção do HL7 Portugal: membros
   da Direção, Conselho Fiscal e Mesa da Assembleia Geral.
-intro: "Composição da direção em três versões: nova, antiga e sample menor."
+intro: "Órgãos sociais atuais e mandatos anteriores."
 ---
 
 <section>
@@ -21,8 +21,6 @@ intro: "Composição da direção em três versões: nova, antiga e sample menor
         <p><strong>Cargo:</strong> {{ membro.cargo }}</p>
         {% if membro.linkedin %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-        {% else %}
-          <p class="muted">LinkedIn indisponível</p>
         {% endif %}
       </article>
     {% endfor %}
@@ -37,8 +35,6 @@ intro: "Composição da direção em três versões: nova, antiga e sample menor
         <p><strong>Cargo:</strong> {{ membro.cargo }}</p>
         {% if membro.linkedin %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-        {% else %}
-          <p class="muted">LinkedIn indisponível</p>
         {% endif %}
       </article>
     {% endfor %}
@@ -53,8 +49,6 @@ intro: "Composição da direção em três versões: nova, antiga e sample menor
         <p><strong>Cargo:</strong> {{ membro.cargo }}</p>
         {% if membro.linkedin %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-        {% else %}
-          <p class="muted">LinkedIn indisponível</p>
         {% endif %}
       </article>
     {% endfor %}
@@ -70,8 +64,6 @@ intro: "Composição da direção em três versões: nova, antiga e sample menor
         <strong>{{ membro.nome }}</strong> - {{ membro.cargo }}
         {% if membro.linkedin %}
           (<a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>)
-        {% else %}
-          <span class="muted">(LinkedIn por adicionar)</span>
         {% endif %}
       </li>
     {% endfor %}
@@ -87,8 +79,6 @@ intro: "Composição da direção em três versões: nova, antiga e sample menor
         <strong>{{ membro.nome }}</strong> - {{ membro.cargo }}
         {% if membro.linkedin %}
           (<a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>)
-        {% else %}
-          <span class="muted">(LinkedIn por adicionar)</span>
         {% endif %}
       </li>
     {% endfor %}

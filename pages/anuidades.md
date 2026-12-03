@@ -12,7 +12,7 @@ faq:
   - question: As quotas são apresentadas em euros?
     answer: Sim. Todos os valores de quota anual nesta página são apresentados em EUR.
   - question: Como inicio o processo de adesão?
-    answer: Para iniciar a adesão, deve usar o link de inscrição indicado nesta página.
+    answer: Para iniciar a adesão, preencha o formulário de inscrição indicado nesta página.
 ---
 
 <div class="table-wrap">
@@ -36,7 +36,7 @@ faq:
   </table>
 </div>
 
-<p>Quem quiser inscrever-se como sócio deve seguir este <a href="#" aria-label="Link de inscrição de sócio">link de inscrição</a>. O URL final será atualizado assim que estiver disponível.</p>
+<p>Para se tornar sócio, preencha o <a href="https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">formulário de inscrição</a>.</p>
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>Perguntas frequentes</h2>
@@ -48,5 +48,5 @@ faq:
   <p>Sim. Todos os valores de quota anual nesta página são apresentados em EUR.</p>
 
   <h3>Como inicio o processo de adesão?</h3>
-  <p>Para iniciar a adesão, deve usar o link de inscrição indicado nesta página.</p>
+  <p>Para iniciar a adesão, preencha o <a href="https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">formulário de inscrição</a>.</p>
 </article>

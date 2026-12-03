@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Privacy Notice
+title: Política de Privacidade
 permalink: /pages/privacy-notice/
 description: >-
   Política de privacidade e tratamento de dados pessoais do HL7 Portugal,

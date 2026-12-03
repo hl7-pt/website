@@ -5,7 +5,7 @@ date: '2026-03-26 09:00:00 +0000'
 author: HL7 Portugal
 categories:
 - Comunicados
-image: assets/images/posts/linkedin-2026-03-26-nova-pagina-ehds.jpg
+image: /assets/images/posts/linkedin-2026-03-26-nova-pagina-ehds.jpg
 ---
 
 💡 O HL7 Portugal disponibilizou uma nova página dedicada ao Espaço Europeu de Dados de Saúde (EHDS): <https://ehds.hl7.pt/>

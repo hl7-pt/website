@@ -5,7 +5,7 @@ date: '2026-05-14 09:00:00 +0000'
 author: HL7 Portugal
 categories:
 - Comunicados
-image: assets/images/posts/linkedin-2026-05-14-servidor-de-terminologias-hl7-portugal.jpg
+image: /assets/images/posts/linkedin-2026-05-14-servidor-de-terminologias-hl7-portugal.jpg
 ---
 
 A interoperabilidade não começa nas APIs.  

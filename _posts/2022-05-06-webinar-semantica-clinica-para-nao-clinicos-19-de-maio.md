@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Eventos
 tags: []
-image: assets/images/posts/Save-The-date-Post_v1.png
+image: /assets/images/posts/Save-The-date-Post_v1.png
 excerpt: ''
 wordpress_post_id: '2437'
 wordpress_slug: webinar-semantica-clinica-para-nao-clinicos-19-de-maio

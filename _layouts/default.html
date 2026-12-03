@@ -5,7 +5,18 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% seo %}
+    {% unless page.image %}
+    <meta property="og:image" content="{{ '/assets/images/og-default.png' | absolute_url }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="{{ '/assets/images/og-default.png' | absolute_url }}">
+    {% endunless %}
     <link rel="alternate" type="application/atom+xml" title="Notícias HL7 Portugal" href="{{ '/feed.xml' | absolute_url }}">
+    <link rel="preload" href="{{ '/assets/fonts/source-sans-3-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
+    <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
     <link rel="preload" href="{{ '/assets/css/main.css' | relative_url }}" as="style">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
     <script defer src="{{ '/assets/js/main.js' | relative_url }}"></script>
@@ -13,7 +24,7 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#conteudo">Saltar para conteudo principal</a>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo principal</a>
     {% include nav.html %}
     <main id="conteudo" class="site-main">
         {{ content }}

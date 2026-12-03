@@ -717,8 +717,6 @@ th {
 .home {
     --home-ink: #1c1c1c;
     --home-code-bg: #f3f5f7;
-    --home-code-ink: #3a4450;
-    --home-mark: #fde3e7;
 }
 
 .home-section {
@@ -826,61 +824,138 @@ th {
     text-decoration-color: var(--color-primary);
 }
 
-/* v2 ↔ FHIR mapping figure */
-.home-mapping {
+/* Interoperability animation */
+.home-interop {
     margin: 0;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.75rem;
+    position: relative;
     min-width: 0;
 }
 
-.home-code {
-    background: var(--home-code-bg);
-    border-left: 4px solid var(--color-primary);
-    border-radius: 0 6px 6px 0;
-    padding: 0.9rem 1.1rem 1rem;
+.interop {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
 }
 
-.home-code-fhir {
-    border-left-color: #7a8794;
+.interop-button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    border-radius: 12px;
 }
 
-.home-code-label {
-    margin: 0 0 0.5rem;
-    font-size: 0.85rem;
+.interop-button:focus-visible {
+    outline: 3px solid var(--home-ink);
+    outline-offset: 4px;
+}
+
+.interop-button[aria-pressed="true"] .interop-packet {
+    opacity: 0.6;
+}
+
+.interop-edge {
+    fill: none;
+    stroke: #dfe3e8;
+    stroke-width: 1.5;
+}
+
+.interop-node circle {
+    fill: #fff;
+    stroke: #d3d8de;
+    stroke-width: 1.5;
+    transition: stroke 0.3s, fill 0.3s;
+}
+
+.interop-icon {
+    fill: none;
+    stroke: #3a4450;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.interop-node text {
+    font-family: var(--font-body);
+    font-size: 14px;
     font-weight: 600;
-    color: #5a6570;
+    fill: #3a4450;
 }
 
-.home-code pre {
-    margin: 0;
-    overflow-x: auto;
-    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-    font-size: 0.82rem;
-    line-height: 1.65;
-    color: var(--home-code-ink);
+.interop-node.is-receiving circle {
+    animation: interop-receive 0.9s ease-out;
 }
 
-.home-code mark {
-    background: var(--home-mark);
-    color: var(--color-primary-dark);
-    border-radius: 3px;
-    padding: 0 2px;
-    transition: background-color 0.15s;
+@keyframes interop-receive {
+    0% { stroke: var(--color-primary); fill: #fff0f2; stroke-width: 2.5; }
+    100% { stroke: #d3d8de; fill: #fff; stroke-width: 1.5; }
 }
 
-.home-mapping:has(mark[data-f="id"]:hover) mark[data-f="id"],
-.home-mapping:has(mark[data-f="name"]:hover) mark[data-f="name"],
-.home-mapping:has(mark[data-f="dob"]:hover) mark[data-f="dob"],
-.home-mapping:has(mark[data-f="sex"]:hover) mark[data-f="sex"] {
-    background: var(--color-primary);
-    color: #fff;
+.interop-core {
+    fill: var(--color-primary);
 }
 
-.home-mapping figcaption {
-    font-size: 0.9rem;
-    color: var(--color-muted);
+.interop-core-text {
+    font-family: var(--font-body);
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    fill: #fff;
+}
+
+.interop-orbit {
+    fill: none;
+    stroke: var(--color-primary);
+    stroke-opacity: 0.35;
+    stroke-width: 1.2;
+    stroke-dasharray: 2 7;
+    stroke-linecap: round;
+    transform-origin: 0 0;
+    animation: interop-orbit 40s linear infinite;
+}
+
+@keyframes interop-orbit {
+    to { transform: rotate(360deg); }
+}
+
+.interop-ripple {
+    fill: none;
+    stroke: var(--color-primary);
+    stroke-width: 2;
+    opacity: 0;
+    transform-origin: 0 0;
+}
+
+.interop-hub.is-pulsing .interop-ripple {
+    animation: interop-ripple 0.8s ease-out;
+}
+
+@keyframes interop-ripple {
+    0% { opacity: 0.55; transform: scale(1); }
+    100% { opacity: 0; transform: scale(1.45); }
+}
+
+.interop-packet {
+    fill: #7a8794;
+}
+
+.interop-packet-ring {
+    fill: #fff;
+    stroke: #7a8794;
+    stroke-width: 2;
+}
+
+.interop-packet-hl7 {
+    fill: var(--color-primary);
+    stroke: #fff;
+    stroke-width: 1.5;
+}
+
+.interop.is-static .interop-orbit {
+    animation: none;
 }
 
 /* Sections */
@@ -1069,10 +1144,16 @@ th {
     .home-join {
         padding: 1.75rem 1.25rem;
     }
+
+    .interop-node text {
+        font-size: 19px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .home-code mark {
+    .interop-orbit,
+    .interop-node circle {
+        animation: none;
         transition: none;
     }
 }

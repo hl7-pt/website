@@ -23,39 +23,44 @@ description: >-
 </script>
 
 <section class="container hero">
-  <h1>HL7 Portugal</h1>
-  <p>Apoiar a comunidade HL7 em prol da saúde.</p>
-  <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Destaques de inscrição e vantagens">
-    {% for item in site.data.carousel %}
+  <div class="hero-intro">
+    <h1 class="hero-logo"><img src="{{ '/assets/images/affiliate.png' | relative_url }}" alt="HL7 Portugal" width="793" height="592"></h1>
+    <p class="hero-tagline">Apoiar a comunidade HL7 em prol da saúde.</p>
+    <a class="hero-news-link" href="{{ '/pages/noticias/' | relative_url }}">Todas as notícias</a>
+  </div>
+  <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Últimas notícias">
+    {% assign latest_posts = site.posts | slice: 0, 5 %}
+    {% for post in latest_posts %}
       <article class="carousel-slide{% if forloop.first %} active{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} de {{ forloop.length }}">
-        <h2>{{ item.titulo }}</h2>
-        <p>{{ item.texto }}</p>
-        <a class="btn" href="{{ item.cta_link | relative_url }}">{{ item.cta_texto }}</a>
+        {% if post.image %}
+          <img class="carousel-image" src="{{ post.image | relative_url }}" alt="" loading="lazy">
+        {% else %}
+          <div class="carousel-image carousel-image-fallback" aria-hidden="true"><span>Notícias</span></div>
+        {% endif %}
+        <div class="carousel-body">
+          <p class="carousel-date">{{ post.date | date: '%d-%m-%Y' }}</p>
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+          {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncate: 160 }}</p>{% endif %}
+          <a class="btn" href="{{ post.url | relative_url }}">Ler notícia</a>
+        </div>
       </article>
     {% endfor %}
-    <div class="carousel-controls" role="group" aria-label="Controlos dos destaques">
-      <button class="carousel-previous" type="button" aria-label="Destaque anterior"><span aria-hidden="true">‹</span></button>
-      <span class="carousel-status" aria-live="polite" aria-atomic="true">1 / {{ site.data.carousel | size }}</span>
-      <button class="carousel-next" type="button" aria-label="Próximo destaque"><span aria-hidden="true">›</span></button>
+    <div class="carousel-controls" role="group" aria-label="Controlos das notícias">
+      <button class="carousel-previous" type="button" aria-label="Notícia anterior"><span aria-hidden="true">‹</span></button>
+      <span class="carousel-status" aria-live="polite" aria-atomic="true">1 / {{ latest_posts | size }}</span>
+      <button class="carousel-next" type="button" aria-label="Próxima notícia"><span aria-hidden="true">›</span></button>
       <button class="carousel-pause" type="button" aria-label="Pausar rotação automática">Pausar</button>
     </div>
   </div>
 </section>
 
-<section class="container" style="margin-top: 2rem;">
-  <div class="cta-grid">
-    {% for cta in site.data.index_ctas %}
-      <article class="card">
-        <h2>{{ cta.titulo }}</h2>
-        <p>{{ cta.texto }}</p>
-        {% if cta.externo %}
-          <a class="btn" href="{{ cta.link }}" target="_blank" rel="noopener noreferrer" aria-label="{{ cta.botao }}">{{ cta.botao }}</a>
-        {% else %}
-          <a class="btn" href="{{ cta.link | relative_url }}" aria-label="{{ cta.botao }}">{{ cta.botao }}</a>
-        {% endif %}
-      </article>
-    {% endfor %}
-  </div>
+<section class="container cta-strip" aria-label="Formas de participar">
+  {% for cta in site.data.index_ctas %}
+    <a class="cta-chip{% if cta.destaque %} cta-chip-featured{% endif %}" href="{{ cta.link }}"{% if cta.externo %} target="_blank" rel="noopener noreferrer"{% endif %}>
+      <span class="cta-chip-channel">{{ cta.canal }}</span>
+      <span class="cta-chip-title">{{ cta.botao }} <span aria-hidden="true">→</span></span>
+    </a>
+  {% endfor %}
 </section>
 
 <section class="container" style="margin-top: 2rem;">

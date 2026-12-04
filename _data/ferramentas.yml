@@ -32,7 +32,7 @@ seccoes:
         descricao: Versão publicada da especificação.
       - nome: FHIR em desenvolvimento
         url: https://build.fhir.org/
-        descricao: Build contínuo da próxima versão.
+        descricao: Próxima versão, atualizada à medida que é escrita.
       - nome: Validador FHIR
         url: https://validator.fhir.org/
         descricao: Valida recursos contra a especificação e contra perfis de guias de implementação.
@@ -58,9 +58,6 @@ seccoes:
   - titulo: Servidores FHIR públicos
     nota: Servidores abertos para testes. Use só dados fictícios; nunca envie dados reais de doentes.
     links:
-      - nome: Servidor FHIR do HL7 Portugal
-        url: https://fhir.hl7.pt/
-        descricao: Testes e formação.
       - nome: HAPI FHIR
         url: https://hapi.fhir.org/
         descricao: Servidor público de testes, em várias versões do FHIR.
@@ -94,6 +91,9 @@ seccoes:
       - nome: Synthea
         url: https://synthetichealth.github.io/synthea/
         descricao: Gera doentes sintéticos em FHIR, úteis para testes sem dados reais.
+      - nome: openEHR
+        url: https://www.openehr.org/
+        descricao: Standard aberto para modelar registos clínicos, complementar ao FHIR.
 
   - titulo: Terminologias
     links:
@@ -148,9 +148,6 @@ seccoes:
       - nome: GitHub FHIR
         url: https://github.com/HL7/fhir
         descricao: Código-fonte da especificação FHIR.
-      - nome: openEHR
-        url: https://www.openehr.org/
-        descricao: Standard aberto para modelar registos clínicos, complementar ao FHIR.
 
   - titulo: Documentação e legislação em Portugal
     links:

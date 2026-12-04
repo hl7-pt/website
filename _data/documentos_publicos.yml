@@ -1,88 +1,70 @@
+# Documentos públicos (pages/documentos-publicos.md).
+# Os PDFs ficam em assets/docs/publicos/.
+# Cada documento tem título e, se tiver, data (aaaa-mm-dd).
+# Um documento com um ficheiro usa "link"; com vários (convocatória e ata) usa "anexos".
+
 secoes:
-  - titulo: Relatórios de Atividades e Contas
-    descricao: Relatórios públicos anuais da associação.
+  - titulo: Relatórios de atividades e contas
+    descricao: Relatórios anuais da associação.
     documentos:
-      - titulo: Relatório de Atividades e Contas 2022
-        data: 2023-02-01
-        tipo: Relatório
-        link: https://www.hl7.pt/wp-content/uploads/2023/02/HL7PT_RAC_2022_vf2.pdf
-      - titulo: Relatório de Atividades e Contas 2021
-        data: 2022-03-01
-        tipo: Relatório
-        link: https://www.hl7.pt/wp-content/uploads/2022/03/HL7PT_RAC_2021_vf.pdf
-      - titulo: Relatório de Atividades e Contas 2020
-        data: 2021-11-01
-        tipo: Relatório
-        link: https://www.hl7.pt/wp-content/uploads/2021/11/HL7PT_RAC_2020_vf.pdf
-      - titulo: Relatório de Atividades e Contas 2019
-        data: 2021-11-01
-        tipo: Relatório
-        link: https://www.hl7.pt/wp-content/uploads/2021/11/HL7PT_RAC_2019_v1.pdf
-      - titulo: Relatório de Atividades e Contas 2018
-        data: 2021-11-01
-        tipo: Relatório
-        link: https://www.hl7.pt/wp-content/uploads/2021/11/HL7PT_RAC_2018_v1.pdf
-      - titulo: Relatório de Atividades e Contas 2017
-        data: 2021-11-01
-        tipo: Relatório
-        link: https://www.hl7.pt/wp-content/uploads/2021/11/HL7PT_RAC_2017_vf.pdf
+      - titulo: Relatório de atividades e contas 2022
+        link: /assets/docs/publicos/HL7PT_RAC_2022_vf2.pdf
+      - titulo: Relatório de atividades e contas 2021
+        link: /assets/docs/publicos/HL7PT_RAC_2021_vf.pdf
+      - titulo: Relatório de atividades e contas 2020
+        link: /assets/docs/publicos/HL7PT_RAC_2020_vf.pdf
+      - titulo: Relatório de atividades e contas 2019
+        link: /assets/docs/publicos/HL7PT_RAC_2019_v1.pdf
+      - titulo: Relatório de atividades e contas 2018
+        link: /assets/docs/publicos/HL7PT_RAC_2018_v1.pdf
+      - titulo: Relatório de atividades e contas 2017
+        link: /assets/docs/publicos/HL7PT_RAC_2017_vf.pdf
 
   - titulo: Assembleia Geral
-    descricao: Convocatórias e atas públicas de assembleias gerais.
+    descricao: Convocatórias e atas das assembleias gerais.
     documentos:
-      - titulo: AG 11 - Convocatória
+      - titulo: Assembleia geral n.º 11
         data: 2024-03-14
-        tipo: Convocatória
-        link: https://www.hl7.pt/wp-content/uploads/2024/12/AG-11-20240314-convocatoria_signed.pdf
-      - titulo: AG 10 - Convocatória
+        anexos:
+          - nome: Convocatória
+            link: /assets/docs/publicos/AG-11-20240314-convocatoria_signed.pdf
+      - titulo: Assembleia geral n.º 10
         data: 2023-03-09
-        tipo: Convocatória
-        link: https://www.hl7.pt/wp-content/uploads/2023/02/AG-10-20230309-convocatoria.pdf
-      - titulo: AG 10 - Ata
-        data: 2023-06-01
-        tipo: Ata
-        link: https://www.hl7.pt/wp-content/uploads/2023/06/AG-10-20230309-ata-v2_signed_signed.pdf
-      - titulo: AG 9 - Convocatória
+        anexos:
+          - nome: Convocatória
+            link: /assets/docs/publicos/AG-10-20230309-convocatoria.pdf
+          - nome: Ata
+            link: /assets/docs/publicos/AG-10-20230309-ata-v2_signed_signed.pdf
+      - titulo: Assembleia geral n.º 9
         data: 2023-02-09
-        tipo: Convocatória
-        link: https://www.hl7.pt/wp-content/uploads/2023/02/AG-9-20230209-convocatoria-1.pdf
-      - titulo: AG 9 - Ata
-        data: 2023-02-09
-        tipo: Ata
-        link: https://www.hl7.pt/wp-content/uploads/2023/02/AG-9-20230209-ata.pdf
+        anexos:
+          - nome: Convocatória
+            link: /assets/docs/publicos/AG-9-20230209-convocatoria-1.pdf
+          - nome: Ata
+            link: /assets/docs/publicos/AG-9-20230209-ata.pdf
 
   - titulo: Conselho Fiscal
-    descricao: Atas públicas de reuniões do conselho fiscal.
+    descricao: Atas das reuniões do conselho fiscal.
     documentos:
-      - titulo: CF 13 - 2025-06-16
+      - titulo: Ata da reunião n.º 13
         data: 2025-06-16
-        tipo: Ata
-        link: https://www.hl7.pt/wp-content/uploads/2025/06/CF-13-20250616.pdf
-      - titulo: CF 12 - 2024-12-16
+        link: /assets/docs/publicos/CF-13-20250616.pdf
+      - titulo: Ata da reunião n.º 12
         data: 2024-12-16
-        tipo: Ata
-        link: https://www.hl7.pt/wp-content/uploads/2024/12/CF-12-20241216_signed3.pdf
-      - titulo: CF 11 - 2024-06-18
+        link: /assets/docs/publicos/CF-12-20241216_signed3.pdf
+      - titulo: Ata da reunião n.º 11
         data: 2024-06-18
-        tipo: Ata
-        link: https://www.hl7.pt/wp-content/uploads/2024/12/CF-11-20240618_signed_signed.pdf
-      - titulo: CF 10 - 2023-12-18
+        link: /assets/docs/publicos/CF-11-20240618_signed_signed.pdf
+      - titulo: Ata da reunião n.º 10
         data: 2023-12-18
-        tipo: Ata
-        link: https://www.hl7.pt/wp-content/uploads/2024/04/CF-10-20231218_signed3.pdf
+        link: /assets/docs/publicos/CF-10-20231218_signed3.pdf
 
   - titulo: Documentos técnicos
     descricao: Pareceres e documentos técnicos do HL7 Portugal.
     documentos:
-      - titulo: Comentário ET RSE HL7PT eMAIS
-        data: 2026-07-21
-        tipo: Documento Técnico
+      - titulo: Comentário do HL7 Portugal e da e-MAIS à ET do RSE
         link: /assets/docs/publicos/Comentario_ET_RSE_HL7PT_eMAIS-1.pdf
-      - titulo: Parceria eMAIS HL7PT
-        data: 2026-07-21
-        tipo: Parceria
-        link: /assets/docs/publicos/Parceria_emais_hl7pt.pdf
-      - titulo: Comentário ET RSE HL7PT eMAIS parte 2
-        data: 2026-07-21
-        tipo: Documento Técnico
+      - titulo: Comentário à ET do RSE na consulta pública (parte 2)
         link: /assets/docs/publicos/comentario-ET-RSE_consulta-publica-2-1.pdf
+      - titulo: Protocolo de parceria entre o HL7 Portugal e a e-MAIS
+        link: /assets/docs/publicos/Parceria_emais_hl7pt.pdf

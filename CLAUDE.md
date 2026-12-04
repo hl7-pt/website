@@ -8,8 +8,7 @@ Jekyll site for the HL7 Portugal association. Deployed by GitHub Actions (`.gith
 
 - Build: `bundle exec jekyll build -q`
 - Serve: `bundle exec jekyll serve --port 4000`. Restart it after adding or changing anything in `_plugins/`, because plugins only load at startup.
-- Tests: `node tests/carousel.test.cjs` (3 must pass).
-- A task is done only after build, tests, and a look at the affected pages at 1440px and 390px with no horizontal scroll (`scrollWidth <= innerWidth`).
+- A task is done only after the build and a look at the affected pages at 1440px and 390px with no horizontal scroll (`scrollWidth <= innerWidth`).
 - Delete temporary screenshot or inspector output (`.playwright-mcp/`, `.taste-skill/`) when finished. Never commit unless asked.
 
 ## Site copy (Portuguese from Portugal)
@@ -56,5 +55,5 @@ All visible text is PT-PT, never Brazilian Portuguese. Use these terms everywher
 
 ## Ask first
 
-- Deleting files, including the unused carousel code (`assets/js/main.js` carousel part, `tests/carousel.test.cjs`, `_data/carousel.yml`).
+- Deleting files.
 - Changing permalinks, the domain (`url` in `_config.yml`), or anything about deployment.

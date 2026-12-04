@@ -1080,3 +1080,117 @@ tbody tr:last-child td {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+/* Especificações técnicas */
+.ig-partner {
+    margin-left: 0.35rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4a4a4a;
+}
+
+.link-list dd.ig-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin-top: 0.5rem;
+}
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.process-steps li {
+    background: #f5f6f8;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+}
+
+.process-step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: #1c1c1c;
+    color: #fff;
+    font-weight: 700;
+}
+
+.process-steps h3 {
+    margin: 0.6rem 0 0.25rem;
+    font-size: 1.05rem;
+}
+
+.process-steps p {
+    margin: 0;
+    color: #3d3d3d;
+}
+
+@media (max-width: 900px) {
+    .process-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .process-steps {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Documentos públicos */
+.doc-list {
+    display: grid;
+    gap: 0.5rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.doc-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+    background: #f5f6f8;
+    border-radius: 8px;
+    padding: 0.85rem 1.2rem;
+}
+
+.doc-title {
+    font-weight: 600;
+}
+
+a.doc-title {
+    display: inline-block;
+    padding: 0.35rem 0;
+}
+
+.doc-format {
+    font-weight: 400;
+    font-size: 0.9em;
+}
+
+.doc-date {
+    color: #4a4a4a;
+    font-variant-numeric: tabular-nums;
+}
+
+.doc-attachments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    flex-basis: 100%;
+}
+
+.doc-attachments a {
+    display: inline-block;
+    padding: 0.35rem 0;
+}

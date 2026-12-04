@@ -5,40 +5,29 @@ permalink: /pages/documentos-publicos/
 description: >-
   Documentos públicos do HL7 Portugal: atas de assembleia, relatórios de
   atividade, estatutos e demais materiais produzidos pela associação.
-intro: Documentos e materiais públicos produzidos ao longo da atividade da associação.
+intro: Relatórios, atas e pareceres do HL7 Portugal.
 ---
 
 {% for secao in site.data.documentos_publicos.secoes %}
-  <section style="margin-top: 2rem;">
-    <h2>{{ secao.titulo }}</h2>
-    <p class="muted">{{ secao.descricao }}</p>
-    <div class="table-wrap">
-      <table aria-label="{{ secao.titulo }}">
-        <thead>
-          <tr>
-            <th>Título</th>
-            <th>Data</th>
-            <th>Tipo</th>
-            <th>Ligação</th>
-          </tr>
-        </thead>
-        <tbody>
-          {% for doc in secao.documentos %}
-            <tr>
-              <td>{{ doc.titulo }}</td>
-              <td>{{ doc.data | date: '%d.%m.%Y' }}</td>
-              <td>{{ doc.tipo }}</td>
-              <td>
-                {% if doc.link contains '://' %}
-                  <a href="{{ doc.link }}" target="_blank" rel="noopener noreferrer">Abrir</a>
-                {% else %}
-                  <a href="{{ doc.link | relative_url }}" target="_blank" rel="noopener noreferrer">Abrir</a>
-                {% endif %}
-              </td>
-            </tr>
-          {% endfor %}
-        </tbody>
-      </table>
-    </div>
-  </section>
+<section class="link-section" aria-labelledby="docs-{{ forloop.index }}">
+  <h2 id="docs-{{ forloop.index }}">{{ secao.titulo }}</h2>
+  <p class="link-section-note">{{ secao.descricao }}</p>
+  <ul class="doc-list">
+    {% for doc in secao.documentos %}
+    <li>
+      {% if doc.anexos %}
+        <span class="doc-title">{{ doc.titulo }}</span>
+      {% else %}
+        <a class="doc-title" href="{{ doc.link | relative_url }}" target="_blank" rel="noopener noreferrer">{{ doc.titulo }} <span class="doc-format">(PDF)</span></a>
+      {% endif %}
+      {% if doc.data %}<span class="doc-date">{{ doc.data | date: '%d.%m.%Y' }}</span>{% endif %}
+      {% if doc.anexos %}
+      <span class="doc-attachments">
+        {% for anexo in doc.anexos %}<a href="{{ anexo.link | relative_url }}" target="_blank" rel="noopener noreferrer">{{ anexo.nome }} <span class="doc-format">(PDF)</span></a>{% endfor %}
+      </span>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
 {% endfor %}

@@ -5,35 +5,35 @@ permalink: /pages/formacao/
 description: >-
   Oferta formativa em HL7 e FHIR para profissionais de saúde e TI: cursos
   em português, certificações internacionais e descontos para sócios do HL7 Portugal.
-intro: Formação e certificação em interoperabilidade HL7.
+intro: Cursos e certificação em HL7 e FHIR, com desconto para sócios do HL7 Portugal.
 ---
 
 <article class="card">
-  <p>O HL7 Portugal tem promovido sessões de sensibilização para o tópico da interoperabilidade em saúde.</p>
+  <h2>Curso FHIR em português</h2>
+  <p>Curso de FHIR em português, com condições especiais para sócios do HL7 Portugal.</p>
+  <p><a href="https://www.ciencia-letras.pt/cursos/hl7-fhir/" target="_blank" rel="noopener noreferrer">Ver o curso FHIR em português</a></p>
 
-  <h2>Curso HL7 FHIR em português</h2>
-  <p>Atualmente existe uma formação de FHIR em português com condições especiais para os sócios do HL7 Portugal:</p>
-  <p><a href="https://ciencia-letras.pt/hl7-fhir/" target="_blank" rel="noopener noreferrer">Curso FHIR em Português</a></p>
+  <h2>Cursos do HL7 International (em inglês)</h2>
+  <p>Os sócios do HL7 Portugal têm desconto nos cursos do HL7 International.</p>
+  <p><a href="https://www.hl7.org/training/index.cfm" target="_blank" rel="noopener noreferrer">Ver os cursos do HL7 International</a></p>
 
-  <p>Recomendamos ainda as ações realizadas pelo HL7 International (em inglês), das quais os sócios do HL7 Portugal podem beneficiar de um desconto significativo.</p>
-  <p><a href="http://www.hl7.org/training/index.cfm?ref=nav" target="_blank" rel="noopener noreferrer">Ações de formação HL7 International</a></p>
+  <h3>HL7 Fundamentals</h3>
+  <p>Curso introdutório online, de 12 semanas, sobre HL7 v2, CDA e FHIR, para quem começa do zero. Não tem aulas ao vivo: tem exercícios semanais, questionários e exames, com o apoio de instrutores e tutores. Conte com 5 a 7 horas por semana.</p>
+  <p><a href="https://www.hl7.org/training/HL7-fundamentals.cfm" target="_blank" rel="noopener noreferrer">Ver o HL7 Fundamentals</a></p>
 
-  <h2>Curso HL7 Fundamentals</h2>
-  <p>Um curso introdutório com a duração de 12 semanas, em formato workshop com exercícios práticos e exemplos. Este curso assíncrono (sem aulas presenciais) é ideal para aqueles que não têm conhecimentos prévios sobre a família de normas HL7, incluindo a versão 2, Clinical Document Architecture (CDA) e Fast Healthcare Interoperability Resources (FHIR).</p>
-  <p>É um curso online orientado por instrutor, tutores e colegas, com avaliações em exercícios semanais, questionários, exames e projetos. Deverá estar preparado para dedicar entre 5 e 7 horas por semana para obter resultados aceitáveis. Existem edições em inglês e em espanhol.</p>
-  <p><a href="http://www.hl7.org/training/HL7-fundamentals.cfm?ref=nav" target="_blank" rel="noopener noreferrer">Detalhes do curso HL7 Fundamentals</a> (em inglês).</p>
-
-  <h3>Como se inscrever</h3>
-  <p>Para se registar num evento de formação ou para um exame, a pessoa deve fazer um registo no site <a href="http://hl7.org/" target="_blank" rel="noopener noreferrer">hl7.org</a>, o qual é gratuito.</p>
-  <p>Após login, deve selecionar a formação desejada e carregar no botão "Register". Depois, será necessário preencher os dados solicitados e marcar a opção "I am a/an HL7 Member".</p>
-  <p>Após preencher os dados, aparecerá o valor a pagar assumindo que se trata de um colaborador de um sócio ou um sócio do HL7 Portugal.</p>
-  <p>Posteriormente, o HL7 International irá confirmar junto do HL7 Portugal que a pessoa inscrita efetivamente é sócio com quotas em dia. Qualquer colaborador de um sócio nosso pode usufruir do desconto.</p>
+  <h3>Como obter o desconto de sócio</h3>
+  <ol>
+    <li>Crie uma conta gratuita em <a href="https://www.hl7.org/" target="_blank" rel="noopener noreferrer">hl7.org</a>.</li>
+    <li>Escolha a formação ou o exame e clique em "Register".</li>
+    <li>Preencha os dados e marque "I am a/an HL7 Member". O preço apresentado já tem o desconto.</li>
+    <li>O HL7 International confirma junto do HL7 Portugal que é sócio com as quotas em dia.</li>
+  </ol>
+  <p>O desconto aplica-se a qualquer colaborador de uma organização sócia.</p>
 </article>
 
 <article class="card" style="margin-top: 2rem;">
   <h2>Certificação</h2>
-  <p>A HL7 International realiza a certificação de profissionais em HL7 CDA, HL7 FHIR, HL7 versão 2 e HL7 versão 3.</p>
-  <p><a href="http://www.hl7.org/certification/index.cfm?ref=nav" target="_blank" rel="noopener noreferrer">Página HL7 International para certificação</a></p>
-  <p><a href="http://www.hl7.org/implement/certificationdirectory.cfm?country_code_id=168&sortBy=CertificationDate&sortDirection=desc&offset=1" target="_blank" rel="noopener noreferrer">Lista de pessoas certificadas em HL7 em Portugal</a></p>
+  <p>O HL7 International certifica profissionais em HL7 v2, v3, CDA e FHIR. Os exames fazem-se online, através da plataforma Webassessor.</p>
+  <p><a href="https://www.hl7.org/certification/index.cfm" target="_blank" rel="noopener noreferrer">Ver a certificação HL7</a></p>
+  <p><a href="https://www.hl7.org/implement/certificationdirectory.cfm?country_code_id=168&sortBy=CertificationDate&sortDirection=desc&offset=1" target="_blank" rel="noopener noreferrer">Pessoas certificadas em Portugal</a></p>
 </article>
-

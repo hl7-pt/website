@@ -10,7 +10,7 @@ faq:
   - question: Preciso de um OID?
     answer: Se a entidade atua na área da saúde e precisa de identificar objetos de forma única para interoperabilidade regional, nacional ou internacional, deve solicitar um OID.
   - question: Como pedir um OID ao HL7 Portugal?
-    answer: Os pedidos devem ser enviados para info@hl7.pt e podem ser gratuitos para catálogo geral de interesse público na saúde e para entidades sócias do HL7 Portugal.
+    answer: Os pedidos devem ser enviados para geral@hl7.pt e podem ser gratuitos para catálogo geral de interesse público na saúde e para entidades sócias do HL7 Portugal.
 ---
 
 <article class="card">
@@ -105,7 +105,7 @@ faq:
   </ul>
 
   <h3>Como pedir um OID ao HL7 Portugal</h3>
-  <p>Os pedidos devem ser enviados para <a href="mailto:info@hl7.pt">info@hl7.pt</a>.</p>
+  <p>Os pedidos devem ser enviados para <a href="mailto:geral@hl7.pt">geral@hl7.pt</a>.</p>
   <ul>
     <li>OID para catálogo geral de interesse público na saúde: gratuito.</li>
     <li>OID para entidade sócia do HL7 Portugal: gratuito.</li>
@@ -115,7 +115,7 @@ faq:
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>Formulário base para pedido de OID</h2>
-  <p>Enquanto não existir formulário online, enviar por email para <a href="mailto:info@hl7.pt">info@hl7.pt</a> com os seguintes campos:</p>
+  <p>Enquanto não existir formulário online, enviar por email para <a href="mailto:geral@hl7.pt">geral@hl7.pt</a> com os seguintes campos:</p>
   <ul>
     <li>Primeiro nome, último nome, email de quem submete.</li>
     <li>Contacto do registo: nome, função, telefone, email, morada.</li>

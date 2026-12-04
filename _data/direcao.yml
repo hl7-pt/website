@@ -26,7 +26,7 @@ nova:
       foto: assets/images/direcao/Profissional_Antonio-1.jpg
     - nome: Carlos Sousa
       cargo: Vogal
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/xcarlossousa"
       foto: assets/images/direcao/Carlos-Sousa.jpg
     - nome: Vitor Costa
       cargo: Vogal
@@ -35,7 +35,7 @@ nova:
   mesa_assembleia_geral:
     - nome: Tiago Costa
       cargo: Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/tiagonscosta"
       foto: /assets/images/direcao/PHOTO-2023-03-09-14-59-55.jpg
     - nome: André Mota
       cargo: Vice-Presidente
@@ -47,7 +47,7 @@ nova:
       foto: assets/images/direcao/Ricardo-Correia.png
 
 antiga:
-  titulo: Executivo 23-25
+  titulo: Orgãos Sociais 23-25
   membros:
     - nome: João Almeida
       cargo: Presidente
@@ -55,7 +55,7 @@ antiga:
       foto: /assets/images/direcao/Foto_Lkdin-e1684159906458.jpg
     - nome: Joana Cunha
       cargo: Vice-Presidente
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/joana-cunha-1a253428/"
       foto: assets/images/direcao/joana-cunha (1).jpg
     - nome: Vitor Costa
       cargo: Tesoureiro
@@ -63,81 +63,67 @@ antiga:
       foto: /assets/images/direcao/PHOTO-2023-03-09-15-03-03-e1684159857218.jpg
     - nome: Sara Caçador
       cargo: Secretário
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/saracmonteiro13/"
       foto: assets/images/direcao/PHOTO-2023-03-10-10-33-09-e1684160019456.jpg
     - nome: João Magalhães
       cargo: Vogal
       linkedin: "https://www.linkedin.com/in/joaocarlosmagalhaes/"
       foto: /assets/images/direcao/PHOTO-2023-03-09-22-03-50.jpg
     - nome: António Martins
-      cargo: Presidente
+      cargo: Presidente CF
       linkedin: "https://www.linkedin.com/in/digiplan/"
       foto: assets/images/direcao/Profissional_Antonio-1.jpg
     - nome: Carlos Sousa
-      cargo: Vogal
-      linkedin: ""
+      cargo: Vogal CF
+      linkedin: "https://www.linkedin.com/in/xcarlossousa"
       foto: assets/images/direcao/Carlos-Sousa.jpg
     - nome: Bruno Moniz
-      cargo: Vogal
-      linkedin: ""
+      cargo: Vogal CF
+      linkedin: "https://www.linkedin.com/in/brunomoniz/"
       foto: assets/images/direcao/PHOTO-2023-03-09-15-56-35-e1684160049592.jpg
     - nome: Tiago Costa
-      cargo: Presidente
-      linkedin: ""
+      cargo: Presidente AG
+      linkedin: "https://www.linkedin.com/in/tiagonscosta"
       foto: /assets/images/direcao/PHOTO-2023-03-09-14-59-55.jpg
     - nome: André Mota
-      cargo: Vice-Presidente
+      cargo: Vice-Presidente AG
       linkedin: "https://www.linkedin.com/in/andremoah/"
       foto: /assets/images/direcao/PHOTO-2023-03-18-16-49-03-e1684159980812.jpg
     - nome: Ricardo Correia
-      cargo: Secretário
+      cargo: Secretário AG
       linkedin: "https://www.linkedin.com/in/ricardojccorreia/"
       foto: assets/images/direcao/Ricardo-Correia.png
 
 sample_menor:
-  titulo: Executivo 21-23
+  titulo: Órgãos sociais 2021-2023
   membros:
     - nome: António Martins
       cargo: Presidente
       linkedin: "https://www.linkedin.com/in/digiplan/"
-      foto: assets/images/direcao/Profissional_Antonio-1.jpg
-    - nome: Joana Cunha
-      cargo: Vice-Presidente
-      linkedin: ""
-      foto: assets/images/direcao/joana-cunha (1).jpg
-    - nome: Vitor Costa
-      cargo: Tesoureiro
-      linkedin: "https://www.linkedin.com/in/vnmcosta/"
-      foto: /assets/images/direcao/PHOTO-2023-03-09-15-03-03-e1684159857218.jpg
-    - nome: Sara Caçador
-      cargo: Secretário
-      linkedin: ""
-      foto: assets/images/direcao/PHOTO-2023-03-10-10-33-09-e1684160019456.jpg
-    - nome: João Magalhães
-      cargo: Vogal
-      linkedin: "https://www.linkedin.com/in/joaocarlosmagalhaes/"
-      foto: /assets/images/direcao/PHOTO-2023-03-09-22-03-50.jpg
-    - nome: António Martins
-      cargo: Presidente
-      linkedin: "https://www.linkedin.com/in/digiplan/"
-      foto: assets/images/direcao/Profissional_Antonio-1.jpg
-    - nome: Carlos Sousa
-      cargo: Vogal
-      linkedin: ""
-      foto: assets/images/direcao/Carlos-Sousa.jpg
-    - nome: Bruno Moniz
-      cargo: Vogal
-      linkedin: ""
-      foto: assets/images/direcao/PHOTO-2023-03-09-15-56-35-e1684160049592.jpg
-    - nome: Tiago Costa
-      cargo: Presidente
-      linkedin: ""
-      foto: /assets/images/direcao/PHOTO-2023-03-09-14-59-55.jpg
-    - nome: André Mota
-      cargo: Vice-Presidente
-      linkedin: "https://www.linkedin.com/in/andremoah/"
-      foto: /assets/images/direcao/PHOTO-2023-03-18-16-49-03-e1684159980812.jpg
     - nome: Ricardo Correia
-      cargo: Secretário
+      cargo: Vice-Presidente
       linkedin: "https://www.linkedin.com/in/ricardojccorreia/"
-      foto: assets/images/direcao/Ricardo-Correia.png
+    - nome: Carlos Sousa
+      cargo: Secretário
+      linkedin: "https://www.linkedin.com/in/xcarlossousa"
+    - nome: Paulo Alves
+      cargo: Vogal
+      linkedin: "https://www.linkedin.com/in/paulojralves"
+    - nome: Fernando Zenha
+      cargo: Presidente CF
+      linkedin: ""
+    - nome: Tiago Costa
+      cargo: Vogal CF
+      linkedin: "https://www.linkedin.com/in/tiagonscosta"
+    - nome: Vitor Simões
+      cargo: Vogal CF
+      linkedin: "https://www.linkedin.com/in/vmfsimoes"
+    - nome: João Maltez
+      cargo: Presidente AG
+      linkedin: "https://www.linkedin.com/in/jo%C3%A3o-maltez-a21204"
+    - nome: Correia de Sousa
+      cargo: Vice-Presidente AG
+      linkedin: "https://www.linkedin.com/in/josecorreiasousa"
+    - nome: Luísa Silva
+      cargo: Secretário AG
+      linkedin: "https://www.linkedin.com/in/luisamaio"

@@ -1,53 +1,44 @@
 ---
 layout: page
-title: Vantagens e testemunhos
+title: Vantagens de ser sócio
 permalink: /pages/vantagens-testemunhos/
 description: >-
-  Descubra as vantagens de ser sócio do HL7 Portugal: acesso a formação,
-  influência nos standards, rede de contactos e testemunhos de sócios.
-intro: Benefícios de adesão ao HL7 Portugal e testemunhos da comunidade.
+  Vantagens de ser sócio do HL7 Portugal: votação nos standards, apoio em
+  projetos, reuniões, webinars e desconto em formação.
+intro: O HL7 Portugal reúne prestadores de cuidados de saúde, organismos públicos, fabricantes de software e equipamentos, farmacêuticas e consultoras que trabalham em interoperabilidade. Estas são as vantagens de ser sócio.
 ---
-
-<article class="card" style="margin-bottom: 2rem;">
-  <h2>Ser sócio tem as suas vantagens</h2>
-  <p>Ser sócio do HL7 Portugal disponibiliza recursos valiosos para prestadores de cuidados de saúde, stakeholders do governo, pagadores, empresas farmacêuticas, fabricantes de equipamentos e software e empresas de consultoria.</p>
-  <p>Aqui são apresentados alguns benefícios disponibilizados com a associação ao HL7 Portugal.</p>
-</article>
 
 <div class="card-grid" style="margin-bottom: 2rem;">
   <article class="card">
-    <h2>Influenciar o ambiente e políticas tecnológicas do futuro, pela votação nos standards</h2>
-    <p>A capacidade de votar nos standards HL7 é um dos benefícios mais importantes. Os standards HL7, incluindo o HL7 Fast Healthcare Interoperability Resources (FHIR) e o Consolidated Clinical Document Architecture (C-CDA), têm sido proeminentes nas discussões para uso transversal na saúde em Portugal.</p>
-    <p>Votar nos standards HL7 é uma das formas mais eficazes de influenciar a sua utilização e implementação a nível nacional.</p>
+    <h2>Votar nos standards</h2>
+    <p>Os sócios votam nos standards HL7. É a forma mais direta de influenciar a utilização do FHIR e do HL7 v2 em Portugal.</p>
   </article>
 
   <article class="card">
-    <h2>Mostrar à indústria que é o líder que ajuda a tornar a interoperabilidade uma realidade</h2>
-    <p>Os líderes da interoperabilidade criam e modelam os standards da indústria. Ser sócio ativo do HL7 Portugal permite mostrar aos parceiros, clientes e restante ecossistema o compromisso com a interoperabilidade em saúde.</p>
-    <p>Os sócios que são instituições de caráter público são encorajados a utilizar o logótipo “Prestador de saúde com interoperabilidade” no material de comunicação.</p>
+    <h2>Mostrar o seu compromisso</h2>
+    <p>Ser sócio mostra a parceiros e clientes que a sua organização investe em interoperabilidade. As instituições públicas podem usar o selo “Prestador de saúde com interoperabilidade”.</p>
   </article>
 
   <article class="card">
-    <h2>Gerir os custos de implementação e tempo de entrega no mercado</h2>
-    <p>Além da formação, os sócios têm acesso a helpdesk e consultores do HL7 Portugal para desbloquear dúvidas e atrasos em projetos de interoperabilidade, reduzindo custos de execução.</p>
+    <h2>Apoio nos projetos</h2>
+    <p>Os sócios podem colocar dúvidas aos especialistas do HL7 Portugal para desbloquear projetos de interoperabilidade.</p>
   </article>
 
   <article class="card">
-    <h2>Acesso à informação da indústria para auxiliar a tomada de decisão de negócio</h2>
-    <p>A associação oferece acesso a informação de mercado e ao pensamento de líderes da área, suportando decisões estratégicas com impacto organizacional.</p>
+    <h2>Aprender com quem implementa</h2>
+    <p>Participação em reuniões e grupos de utilizadores, com quem já usa os standards em produção.</p>
   </article>
 
   <article class="card">
-    <h2>Aprender as melhores práticas dos líderes da indústria</h2>
-    <p>A participação em reuniões HL7 e user groups (gratuito para sócios) cria oportunidades para colaborar e aprender com líderes de tendência de mercado.</p>
-  </article>
-
-  <article class="card">
-    <h2>Reduzir os custos de formação</h2>
-    <p>Os sócios obtêm acesso a oportunidades de formação gratuitas e a descontos significativos em eventos de formação e workshops (tipicamente 20% ou mais).</p>
-    <p>Os sócios do HL7 Portugal obtêm ainda acesso imediato aos standards HL7 publicados, incluindo o HL7 FHIR.</p>
+    <h2>Webinars e formação com desconto</h2>
+    <p>Acesso aos webinars do HL7 Portugal e desconto em cursos e workshops.</p>
   </article>
 </div>
+
+<article class="card" style="margin-bottom: 2rem;">
+  <h2>Quer ser sócio?</h2>
+  <p><a href="{{ '/pages/anuidades/' | relative_url }}">Consulte as quotas</a> e <a href="https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">preencha a ficha de adesão</a>.</p>
+</article>
 
 <article class="card">
   <h2>Testemunhos</h2>

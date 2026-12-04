@@ -121,7 +121,7 @@
         svg.classList.toggle("is-static", !running);
     }
 
-    const LABEL = 'Animação: seis sistemas de saúde trocam dados através dos padrões HL7. ';
+    const LABEL = 'Animação: seis sistemas de saúde trocam dados através dos standards HL7. ';
     button.addEventListener('click', () => {
         paused = !paused;
         button.setAttribute('aria-pressed', String(paused));

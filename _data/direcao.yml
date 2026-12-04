@@ -1,5 +1,5 @@
 nova:
-  titulo: Direção Atual
+  titulo: Direção atual
   
   direcao:
     - nome: João Almeida

@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Anuidades
+title: Quotas
 permalink: /pages/anuidades/
 description: >-
-  Consulte os valores de quota anual por tipo de membro do HL7 Portugal:
+  Consulte os valores de quota anual por tipo de sócio do HL7 Portugal:
   individuais, instituições de saúde, empresas e organizações académicas.
 intro: Valores de quota anual por tipo de participação na associação.
 faq:
   - question: Onde vejo os valores de quota anual?
-    answer: Os valores de quota anual estão na tabela desta página, organizados por tipo de membro e número de votos.
+    answer: Os valores de quota anual estão na tabela desta página, organizados por tipo de sócio e número de votos.
   - question: As quotas são apresentadas em euros?
     answer: Sim. Todos os valores de quota anual nesta página são apresentados em EUR.
   - question: Como inicio o processo de adesão?
@@ -16,12 +16,12 @@ faq:
 ---
 
 <div class="table-wrap">
-  <table data-sortable="true" aria-label="Tabela de anuidades">
+  <table data-sortable="true" aria-label="Tabela de quotas">
     <thead>
       <tr>
         <th data-sort="text">Tipo</th>
         <th data-sort="number">Votos</th>
-        <th data-sort="number">Quota anual (EUR)</th>
+        <th data-sort="number">Quota anual</th>
       </tr>
     </thead>
     <tbody>
@@ -29,7 +29,7 @@ faq:
         <tr>
           <td>{{ row.tipo }}</td>
           <td>{{ row.votos }}</td>
-          <td>{{ row.quota_anual }}€</td>
+          <td>{{ row.quota_anual }} €</td>
         </tr>
       {% endfor %}
     </tbody>
@@ -42,7 +42,7 @@ faq:
   <h2>Perguntas frequentes</h2>
 
   <h3>Onde vejo os valores de quota anual?</h3>
-  <p>Os valores de quota anual estão na tabela desta página, organizados por tipo de membro e número de votos.</p>
+  <p>Os valores de quota anual estão na tabela desta página, organizados por tipo de sócio e número de votos.</p>
 
   <h3>As quotas são apresentadas em euros?</h3>
   <p>Sim. Todos os valores de quota anual nesta página são apresentados em EUR.</p>

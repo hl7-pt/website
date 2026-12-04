@@ -14,7 +14,7 @@ intro: Ferramentas e ligações úteis para implementação e teste de standards
   <p>Fundada em 1987, a Health Level Seven International (HL7) é uma organização sem fins lucrativos, acreditada pela ANSI, que desenvolve standards para troca, integração, partilha e recuperação de informação eletrónica em saúde.</p>
 
   <p><a href="https://fhir.hl7.pt" target="_blank" rel="noopener noreferrer">Site FHIR (production)</a></p>
-  <p>O FHIR (Fast Healthcare Interoperability Resources) combina elementos das versões HL7 v2, HL7 v3 e CDA com padrões web modernos e foco em facilidade de implementação.</p>
+  <p>O FHIR (Fast Healthcare Interoperability Resources) combina elementos das versões HL7 v2, HL7 v3 e CDA com standards web modernos e foco em facilidade de implementação.</p>
 
   <p><a href="https:///" target="_blank" rel="noopener noreferrer">Site FHIR (dev)</a></p>
   <p>Build de integração e evolução contínua do FHIR (desenvolvimento).</p>
@@ -32,7 +32,7 @@ intro: Ferramentas e ligações úteis para implementação e teste de standards
   <p>Fundada em 1987, a Health Level Seven International (HL7) é uma organização sem fins lucrativos, acreditada pela ANSI, que desenvolve standards para troca, integração, partilha e recuperação de informação eletrónica em saúde.</p>
 
   <p><a href="https://www.hl7.org/fhir/" target="_blank" rel="noopener noreferrer">Site FHIR (production)</a></p>
-  <p>O FHIR (Fast Healthcare Interoperability Resources) combina elementos das versões HL7 v2, HL7 v3 e CDA com padrões web modernos e foco em facilidade de implementação.</p>
+  <p>O FHIR (Fast Healthcare Interoperability Resources) combina elementos das versões HL7 v2, HL7 v3 e CDA com standards web modernos e foco em facilidade de implementação.</p>
 
   <p><a href="https://build.fhir.org/" target="_blank" rel="noopener noreferrer">Site FHIR (dev)</a></p>
   <p>Build de integração e evolução contínua do FHIR (desenvolvimento).</p>

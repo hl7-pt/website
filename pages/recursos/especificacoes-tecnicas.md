@@ -1,15 +1,15 @@
 ---
 layout: page
-title: Especificações Técnicas
+title: Especificações técnicas
 permalink: /pages/recursos/especificacoes-tecnicas/
 description: >-
   Guias de implementação HL7, especificações técnicas e processo de publicação
-  de normas pelo HL7 Portugal.
+  de standards pelo HL7 Portugal.
 intro: Guias de implementação e processo de publicação técnica HL7 Portugal.
 ---
 
 <article class="card">
-  <h2>Guias de Implementação (IGs) em desenvolvimento</h2>
+  <h2>Guias de implementação (IGs) em desenvolvimento</h2>
   <p>Os guias de implementação são desenvolvidos pelas equipas de trabalho com recurso ao GitHub. Com o sistema de deploy, cada modificação gera um exemplo do site do IG para validação e acompanhamento do estado atual.</p>
 
   <div class="table-wrap">
@@ -97,11 +97,11 @@ intro: Guias de implementação e processo de publicação técnica HL7 Portugal
 
   <h3>Fluxo de aprovação</h3>
   <ol>
-    <li>Qualquer membro da HL7 Portugal pode propor um projeto para desenvolver uma especificação.</li>
+    <li>Qualquer sócio do HL7 Portugal pode propor um projeto para desenvolver uma especificação.</li>
     <li>A proposta é submetida ao Comité Técnico, que pode aprovar, rejeitar ou solicitar informação adicional.</li>
-    <li>O projeto é criado e documentado no GitHub da HL7 Portugal.</li>
-    <li>Após revisão, os membros votam a favor, contra (com comentários) ou abstenção.</li>
-    <li>Se aprovada, a especificação é publicada no repositório de publicações da HL7 Portugal.</li>
+    <li>O projeto é criado e documentado no GitHub do HL7 Portugal.</li>
+    <li>Após revisão, os sócios votam a favor, contra (com comentários) ou abstenção.</li>
+    <li>Se aprovada, a especificação é publicada no repositório de publicações do HL7 Portugal.</li>
   </ol>
 </article>
 <img src="{{ 'assets/images/wf-fhir-process.png' | relative_url }}" alt="Descrição da imagem" loading="lazy">

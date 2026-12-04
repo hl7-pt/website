@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Publicações de Interoperabilidade
+title: Publicações de interoperabilidade
 permalink: /pages/recursos/publicacoes-interoperabilidade/
 description: >-
   Artigos, relatórios e notas de referência sobre interoperabilidade em saúde

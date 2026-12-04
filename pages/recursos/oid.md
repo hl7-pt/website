@@ -10,7 +10,7 @@ faq:
   - question: Preciso de um OID?
     answer: Se a entidade atua na área da saúde e precisa de identificar objetos de forma única para interoperabilidade regional, nacional ou internacional, deve solicitar um OID.
   - question: Como pedir um OID ao HL7 Portugal?
-    answer: Os pedidos devem ser enviados para info@hl7.pt e podem ser gratuitos para catálogo geral de interesse público na saúde e para entidades associadas HL7 Portugal.
+    answer: Os pedidos devem ser enviados para info@hl7.pt e podem ser gratuitos para catálogo geral de interesse público na saúde e para entidades sócias do HL7 Portugal.
 ---
 
 <article class="card">
@@ -31,7 +31,7 @@ faq:
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>Necessidades atuais em Portugal</h2>
-  <p>Na área da saúde, projetos de partilha de informação que sigam normas como IHE necessitam de OIDs. O caso da infraestrutura XDS dos Açores é um exemplo recente.</p>
+  <p>Na área da saúde, projetos de partilha de informação que sigam standards como o IHE necessitam de OIDs. O caso da infraestrutura XDS dos Açores é um exemplo recente.</p>
   <p>O SNS e as organizações nacionais podem necessitar de OIDs para objetos derivados de necessidades locais, língua e requisitos legais, por exemplo:</p>
   <ul>
     <li>Documentos</li>
@@ -108,8 +108,8 @@ faq:
   <p>Os pedidos devem ser enviados para <a href="mailto:info@hl7.pt">info@hl7.pt</a>.</p>
   <ul>
     <li>OID para catálogo geral de interesse público na saúde: gratuito.</li>
-    <li>OID para entidade associada HL7 Portugal: gratuito.</li>
-    <li>OID para demais entidades: custo de gestão de 200 EUR.</li>
+    <li>OID para entidade sócia do HL7 Portugal: gratuito.</li>
+    <li>OID para demais entidades: custo de gestão de 200 €.</li>
   </ul>
 </article>
 

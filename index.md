@@ -3,7 +3,7 @@ layout: default
 title: Início
 description: >-
   HL7 Portugal é a associação que apoia a comunidade de interoperabilidade em
-  saúde em Portugal, promovendo os padrões HL7 e FHIR através de formação,
+  saúde em Portugal, promovendo os standards HL7 e FHIR através de formação,
   eventos e recursos técnicos.
 ---
 
@@ -14,7 +14,7 @@ description: >-
   "name": "HL7 Portugal",
   "url": "https://hl7-pt.github.io",
   "logo": "https://hl7-pt.github.io/assets/images/affiliate.png",
-  "description": "Associação portuguesa dedicada à interoperabilidade em saúde com padrões abertos HL7 e FHIR.",
+  "description": "Associação portuguesa dedicada à interoperabilidade em saúde com standards abertos HL7 e FHIR.",
   "email": "geral@hl7.pt",
   "sameAs": [
     "https://www.linkedin.com/company/hl7portugal"
@@ -31,7 +31,7 @@ description: >-
 <section class="container home-hero" aria-labelledby="home-title">
   <div class="home-hero-text">
     <h1 id="home-title">Saúde que fala a mesma língua.</h1>
-    <p class="home-lead">A HL7 Portugal promove os padrões HL7 e FHIR em Portugal, com formação, grupos de trabalho e recursos técnicos abertos à comunidade.</p>
+    <p class="home-lead">O HL7 Portugal promove os standards HL7 e FHIR em Portugal, com formação, grupos de trabalho e recursos técnicos abertos à comunidade.</p>
     <div class="home-actions">
       <a class="home-btn home-btn-primary" href="{{ cta_socio.link }}" target="_blank" rel="noopener noreferrer">Tornar-me sócio</a>
       <a class="home-btn home-btn-secondary" href="{{ '/pages/formacao/' | relative_url }}">Ver formação</a>
@@ -44,7 +44,7 @@ description: >-
   </div>
 
   <figure class="home-interop">
-    <button class="interop-button" type="button" aria-pressed="false" aria-label="Animação: seis sistemas de saúde trocam dados através dos padrões HL7. Pausar animação">
+    <button class="interop-button" type="button" aria-pressed="false" aria-label="Animação: seis sistemas de saúde trocam dados através dos standards HL7. Pausar animação">
       <svg class="interop" viewBox="0 0 560 500" aria-hidden="true" focusable="false">
         <g class="interop-edges">
           <path class="interop-edge" d="M280.0 96.0Q258.0 142.0 280.0 188.0"/>
@@ -134,13 +134,13 @@ description: >-
     </div>
     <div>
       <dt>Promoção</dt>
-      <dd>Levamos os padrões HL7 a eventos, conferências e connectathons.</dd>
+      <dd>Levamos os standards HL7 a eventos, conferências e connectathons.</dd>
     </div>
   </dl>
 </section>
 
 <section class="container home-section" aria-labelledby="home-members">
-  <h2 id="home-members">Entidades associadas</h2>
+  <h2 id="home-members">Entidades sócias</h2>
   <ul class="home-logos">
     {% for socio in site.data.socios %}
       {% assign logo_path = '/assets/images/socios/' | append: socio.ficheiro %}

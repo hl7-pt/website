@@ -1,0 +1,186 @@
+# Ferramentas e ligações (pages/recursos/ferramentas.md).
+# Cada secção tem um título, uma nota opcional e uma lista de ligações.
+# Antes de acrescentar uma ligação, confirmar que abre.
+
+seccoes:
+  - titulo: Ferramentas do HL7 Portugal
+    nota: Ferramentas gratuitas, mantidas pelo HL7 Portugal para a comunidade.
+    links:
+      - nome: Validador HL7 v2
+        url: https://version2.hl7.pt/
+        descricao: Valida a estrutura de mensagens HL7 v2.
+      - nome: Nubilum
+        url: https://nubilum.hl7.pt/
+        descricao: Anonimiza mensagens HL7 v2 antes de as partilhar em testes ou pedidos de suporte. Código aberto no GitHub.
+      - nome: Servidor FHIR
+        url: https://fhir.hl7.pt/
+        descricao: Servidor HAPI FHIR para testes e formação, com endpoint MCP para assistentes de IA.
+      - nome: Servidor de terminologias
+        url: https://terminologias.hl7.pt/
+        descricao: CodeSystems e ValueSets em FHIR, com terminologias usadas em Portugal.
+      - nome: EHDS Portugal
+        url: https://ehds.hl7.pt/
+        descricao: Informação sobre o Espaço Europeu de Dados de Saúde e o que muda em Portugal.
+      - nome: GitHub do HL7 Portugal
+        url: https://github.com/hl7-pt
+        descricao: Código das ferramentas e guias de implementação FHIR em desenvolvimento.
+
+  - titulo: FHIR
+    links:
+      - nome: Especificação FHIR
+        url: https://hl7.org/fhir/
+        descricao: Versão publicada da especificação.
+      - nome: FHIR em desenvolvimento
+        url: https://build.fhir.org/
+        descricao: Build contínuo da próxima versão.
+      - nome: Validador FHIR
+        url: https://validator.fhir.org/
+        descricao: Valida recursos contra a especificação e contra perfis de guias de implementação.
+      - nome: Registo de guias de implementação
+        url: https://fhir.org/guides/registry/
+        descricao: Guias de implementação FHIR publicados em todo o mundo.
+      - nome: Registo de pacotes FHIR
+        url: https://registry.fhir.org/
+        descricao: Pesquisa de pacotes, perfis e extensões.
+      - nome: Simplifier.net
+        url: https://simplifier.net/
+        descricao: Plataforma para publicar e partilhar perfis e guias de implementação.
+      - nome: FSH School
+        url: https://fshschool.org/
+        descricao: Documentação do FHIR Shorthand (FSH) e do compilador SUSHI.
+      - nome: IG Publisher
+        url: https://github.com/HL7/fhir-ig-publisher
+        descricao: Ferramenta oficial para gerar guias de implementação.
+      - nome: Chat FHIR (Zulip)
+        url: https://chat.fhir.org/
+        descricao: Comunidade FHIR internacional, com canais por tema e por país.
+
+  - titulo: Servidores FHIR públicos
+    nota: Servidores abertos para testes. Use só dados fictícios; nunca envie dados reais de doentes.
+    links:
+      - nome: Servidor FHIR do HL7 Portugal
+        url: https://fhir.hl7.pt/
+        descricao: Testes e formação.
+      - nome: HAPI FHIR
+        url: https://hapi.fhir.org/
+        descricao: Servidor público de testes, em várias versões do FHIR.
+      - nome: Firely Server
+        url: https://server.fire.ly/
+        descricao: Servidor público de testes da Firely.
+      - nome: tx.fhir.org
+        url: https://tx.fhir.org/
+        descricao: Servidor de terminologias usado pelo validador e pelo IG Publisher.
+
+  - titulo: Implementação e integração
+    links:
+      - nome: HAPI FHIR
+        url: https://hapifhir.io/
+        descricao: Biblioteca e servidor FHIR em Java, de código aberto. <a href="https://github.com/hapifhir/hapi-fhir" target="_blank" rel="noopener noreferrer">Código no GitHub</a>.
+      - nome: Firely Server
+        url: https://fire.ly/products/firely-server/
+        descricao: Servidor FHIR comercial em .NET.
+      - nome: Open Integration Engine
+        url: https://github.com/OpenIntegrationEngine/engine
+        descricao: Motor de integração de código aberto, derivado do Mirth Connect.
+      - nome: NextGen Connect
+        url: https://github.com/nextgenhealthcare/connect/releases
+        descricao: Motor de integração (antigo Mirth Connect), hoje com licença fechada.
+      - nome: HL7 Tools para VS Code
+        url: https://marketplace.visualstudio.com/items?itemName=RobHolme.hl7tools
+        descricao: Extensão para ler, realçar e editar mensagens HL7 v2 no editor.
+      - nome: oru2xds
+        url: https://github.com/antocm/oru2xds
+        descricao: Exemplo em Python que recebe mensagens HL7 v2 (ER7, MLLP) e as submete num repositório IHE XDS.b (ITI-41).
+      - nome: Synthea
+        url: https://synthetichealth.github.io/synthea/
+        descricao: Gera doentes sintéticos em FHIR, úteis para testes sem dados reais.
+
+  - titulo: Terminologias
+    links:
+      - nome: CTC – Centro de Terminologias Clínicas
+        url: https://www.ctc.min-saude.pt/
+        descricao: Terminologias e catálogos clínicos nacionais (SNOMED CT em Portugal, CPARM, MCDT).
+      - nome: SNOMED International
+        url: https://www.snomed.org/
+        descricao: Terminologia clínica de referência.
+      - nome: LOINC
+        url: https://loinc.org/
+        descricao: Códigos para análises, observações e documentos.
+      - nome: CID (OMS)
+        url: https://icd.who.int/
+        descricao: Classificação Internacional de Doenças, CID-10 e CID-11.
+      - nome: UCUM
+        url: https://ucum.org/
+        descricao: Códigos para unidades de medida.
+      - nome: MedDRA
+        url: https://www.meddra.org/
+        descricao: Terminologia médica para farmacovigilância.
+
+  - titulo: IHE e Europa
+    links:
+      - nome: IHE International
+        url: https://www.ihe.net/
+        descricao: Perfis de integração que combinam standards para casos de uso concretos.
+      - nome: Perfis IHE
+        url: https://profiles.ihe.net/
+        descricao: Especificações técnicas dos perfis IHE.
+      - nome: Gazelle
+        url: https://gazelle.ihe.net/
+        descricao: Ferramentas de teste IHE, usadas nos connectathons.
+      - nome: IHE Europe
+        url: https://www.ihe-europe.net/
+        descricao: IHE na Europa e connectathons europeus.
+      - nome: HL7 Europe
+        url: https://hl7europe.org/
+        descricao: HL7 na Europa e trabalho em torno do EHDS.
+      - nome: Xt-EHR
+        url: https://www.xt-ehr.eu/
+        descricao: Ação conjunta europeia que prepara os formatos de troca do EHDS.
+
+  - titulo: HL7 International
+    links:
+      - nome: HL7 International
+        url: https://www.hl7.org/
+        descricao: Organização que desenvolve os standards HL7 v2, CDA e FHIR.
+      - nome: Confluence HL7
+        url: https://confluence.hl7.org/
+        descricao: Documentação dos grupos de trabalho e projetos do HL7 International.
+      - nome: GitHub FHIR
+        url: https://github.com/HL7/fhir
+        descricao: Código-fonte da especificação FHIR.
+      - nome: openEHR
+        url: https://www.openehr.org/
+        descricao: Standard aberto para modelar registos clínicos, complementar ao FHIR.
+
+  - titulo: Documentação e legislação em Portugal
+    links:
+      - nome: Governação dos Dados da Administração Pública
+        url: https://tic.gov.pt/documents/37177/300714/CTIC-Iniciativa_de_governacao_de_dados_na_AP.pdf/3a1dd443-bdf2-64ed-686f-eb39ad430610
+        descricao: Iniciativa do CTIC para a governação de dados na AP (PDF).
+      - nome: Documentação de interoperabilidade da SPMS
+        url: https://spmspt.atlassian.net/wiki/spaces/DIS/pages/2430042468/Documenta+o+Interoperabilidade
+        descricao: Especificações de interoperabilidade dos serviços nacionais de saúde.
+      - nome: Portaria n.º 234/2015, Anexo III
+        url: https://dre.pt/home/-/dre/69968713/details/maximized
+        descricao: Tabela de preços dos MCDT no SNS. Serve para faturação, não para uso clínico em pedidos e requisições.
+      - nome: Portaria n.º 247/2000
+        url: https://dre.pt/dre/detalhe/portaria/247-2000-276024
+        descricao: Regulamento arquivístico dos hospitais e serviços do Ministério da Saúde. Os processos clínicos (ref. 82) e os MCDT de imagem (ref. 85) têm conservação permanente.
+
+  - titulo: Outras associações
+    links:
+      - nome: e-MAIS
+        url: https://www.e-mais.pt/
+        descricao: Associação dedicada aos sistemas de informação na área da saúde.
+      - nome: APAH
+        url: https://apah.pt/
+        descricao: Associação Portuguesa de Administradores Hospitalares.
+      - nome: Associação Portuguesa de Telemedicina
+        url: https://aptelemedicina.com/
+        descricao: Telemedicina e telessaúde em Portugal.
+      - nome: SBIS
+        url: https://sbis.org.br/
+        descricao: Sociedade Brasileira de Informática em Saúde.
+      - nome: HIMSS
+        url: https://www.himss.org/
+        descricao: Organização internacional dedicada à transformação digital da saúde.

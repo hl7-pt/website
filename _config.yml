@@ -51,5 +51,7 @@ defaults:
 exclude:
   - Gemfile
   - Gemfile.lock
+  - CLAUDE.md
+  - TODO.md
   - node_modules
   - vendor

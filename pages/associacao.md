@@ -11,8 +11,8 @@ intro: Informações de adesão e acesso a documentos para sócios.
 <div class="card-grid">
   <article class="card">
     <h2>Inscrição de sócios</h2>
-    <p>Para aderir, envie os dados institucionais para a secretaria e confirme a categoria de sócio.</p>
-    <a class="btn" href="mailto:geral@hl7.pt">Contactar secretaria</a>
+    <p>Para aderir, preencha o formulário de inscrição. Os valores estão na página <a href="{{ '/pages/anuidades/' | relative_url }}">Quotas</a>.</p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Abrir formulário de inscrição</a>
   </article>
 
   <article class="card">
@@ -23,6 +23,5 @@ intro: Informações de adesão e acesso a documentos para sócios.
       <li><a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Documentação de grupos de trabalho</a></li>
       <li><a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Materiais reservados da associação</a></li>
     </ul>
-    <p class="muted">Substituir pelos links finais com permissão por conta de sócio.</p>
   </article>
 </div>

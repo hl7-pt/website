@@ -71,8 +71,8 @@ secoes:
         tipo: Ata
         link: https://www.hl7.pt/wp-content/uploads/2024/04/CF-10-20231218_signed3.pdf
 
-  - titulo: Documentos técnicos locais
-    descricao: Documentos colocados localmente na pasta assets/docs/publicos.
+  - titulo: Documentos técnicos
+    descricao: Pareceres e documentos técnicos do HL7 Portugal.
     documentos:
       - titulo: Comentário ET RSE HL7PT eMAIS
         data: 2026-07-21
@@ -86,23 +86,3 @@ secoes:
         data: 2026-07-21
         tipo: Documento Técnico
         link: /assets/docs/publicos/comentario-ET-RSE_consulta-publica-2-1.pdf
-
-  - titulo: Recursos técnicos e institucionais
-    descricao: Documentos de referência e páginas com produção técnica da associação.
-    documentos:
-      - titulo: OID
-        data: 2026-07-21
-        tipo: Página
-        link: /pages/recursos/oid/
-      - titulo: Ferramentas
-        data: 2026-07-21
-        tipo: Página
-        link: /pages/recursos/ferramentas/
-      - titulo: Especificações técnicas
-        data: 2026-07-21
-        tipo: Página
-        link: /pages/recursos/especificacoes-tecnicas/
-      - titulo: Publicações de interoperabilidade
-        data: 2026-07-21
-        tipo: Página
-        link: /pages/recursos/publicacoes-interoperabilidade/

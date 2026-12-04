@@ -8,8 +8,6 @@ description: >-
 intro: Documentos e materiais públicos produzidos ao longo da atividade da associação.
 ---
 
-<p class="muted">Esta página agrega documentos públicos e vai sendo atualizada conforme forem publicados novos materiais.</p>
-
 {% for secao in site.data.documentos_publicos.secoes %}
   <section style="margin-top: 2rem;">
     <h2>{{ secao.titulo }}</h2>
@@ -28,7 +26,7 @@ intro: Documentos e materiais públicos produzidos ao longo da atividade da asso
           {% for doc in secao.documentos %}
             <tr>
               <td>{{ doc.titulo }}</td>
-              <td>{{ doc.data }}</td>
+              <td>{{ doc.data | date: '%d.%m.%Y' }}</td>
               <td>{{ doc.tipo }}</td>
               <td>
                 {% if doc.link contains '://' %}

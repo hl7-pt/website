@@ -39,3 +39,87 @@ Pontos em aberto. Os marcados com **[dados]** precisam de informação da direç
 - [ ] `README.md` e `IMPLEMENTACAO.md` estão desatualizados (falam do carrossel na Intro e estão sem acentos) e são publicados no site, porque não estão no `exclude` do `_config.yml`. Acrescentá-los ao `exclude`.
 - [ ] Testar o deploy no GitHub Actions com o plugin `_plugins/strip_emoji.rb`.
 - [ ] Revisão final: percorrer todos os links do menu, rodapé e páginas em desktop e telemóvel.
+
+## Auditoria de produção — registo de 05.12.2026
+
+Consulta e testes realizados em **04.12.2026**; achados incorporados neste TODO em **05.12.2026**, por indicação do responsável. Os itens existentes acima foram preservados; as tabelas seguintes detalham evidência, prioridade e aceitação, incluindo os novos achados. Resultados HTTP são o snapshot de 04.12, não uma nova verificação de hoje.
+
+Auditoria de 04.12.2026, sobre `hl7-pt/website` no commit `17debfc3b0ffbae5520f8814a1439b0046685917`. Este registo conserva os resultados da auditoria; não altera textos legais, dados institucionais ou deploy.
+
+### Build e publicação
+
+`bundle check` e `bundle exec jekyll build --destination <workspace>/work/website-build` passaram. O conector GitHub confirmou que o [run 17](https://github.com/hl7-pt/website/actions/runs/47376015476), do mesmo commit, terminou com sucesso. Isto resolve a dúvida sobre existir um build/deploy bem-sucedido deste SHA; não prova a migração de domínio nem que todos os recursos funcionem no destino final. O build local usou as gems disponíveis e Ruby local; o workflow usa Ruby 3.3.
+
+O site **ainda precisa dos pontos P1 abaixo antes da mudança de domínio**. P1 = bloqueio de lançamento/migração; P2 = corrigir antes da revisão final; P3 = acabamento que pode ser planeado. Os responsáveis são propostas, não atribuições já acordadas.
+
+### Links e URLs
+
+Foram analisadas as **63 páginas HTML** geradas, ficheiros locais e fragmentos. Há **1 destino interno inexistente**, **1 href vazio** e **183 URLs externas únicas**. O inventário completo, com páginas de origem, está em WEBSITE-LINKS.csv (no pacote de revisão de 04.12.2026); os resultados estruturados estão em qa/website-static-audit.json (no pacote de revisão de 04.12.2026) e qa/website-external-links.json (no pacote de revisão de 04.12.2026).
+
+O teste externo foi GET público, com redirects, sem autenticação nem submissão de formulários. Resultados: **124 HTTP 200; 10 HTTP 202; 3 HTTP 404; 4 HTTP 403; 2 HTTP 405; 12 HTTP 429; 23 HTTP 999; 1 HTTP 400; 3 falhas de transporte/DNS; 1 URL malformada rejeitada pelo curl**. HTTP 200 significa resposta HTTP, não certificação do conteúdo. Bloqueios 403/429/999, respostas 202 e falhas de transporte exigem confirmação manual; não foram classificados como links mortos. O 400 é um endpoint MCP, onde um GET sem sessão não é um teste de protocolo válido.
+
+| Prioridade | Evidência | O que fazer | Aceitação / responsável proposto |
+|---|---|---|---|
+| P1 | 34 URLs únicas para `www.hl7.pt/wp-content/`, distribuídas por 22 posts e `pages/recursos/apresentacoes.md` | Migrar PDFs/imagens necessários para assets locais e atualizar referências antes de substituir WordPress. Há 12 respostas 429 neste grupo; obter os originais a partir do acervo institucional. | Nenhum recurso necessário depende do WordPress a desativar; comparar ficheiros/checksums. Equipa web/acervo. |
+| P1 | `_config.yml:7–8`, `index.md:15–16`: `baseurl` vazio e `url`/JSON-LD apontam à raiz `hl7-pt.github.io` | Decidir domínio final; configurar URL, base path, DNS/TLS e metadados. O workflow fornece base path do Pages, mas JSON-LD manual não acompanha isso. Não trocar o domínio automaticamente. | Canonical, OG, sitemap, feed e logótipo resolvem no domínio escolhido. Direção + equipa web. |
+| P1 | `pages/associacao.md:26–28`: três links para `https://drive.google.com/` | Obter URLs reais ou retirar temporariamente a secção. Verificar permissões em sessão de sócio e em sessão anónima. | Cada link abre a pasta certa e os documentos reservados não ficam públicos. Direção/gestor Drive. |
+| P2 | `_posts/2021-11-14-compilacao-de-trabalhos-academicos-sobre-interoperabilidade.md:27`: `/pubs-interoperabilidade/` não existe no build | Criar redirect para recurso equivalente **depois de confirmar equivalência**, ou restaurar o destino. Não assumir que os três títulos provisórios da página atual são o mesmo acervo. | Link e bookmarks antigos abrem a compilação real. Equipa web + responsável científico. |
+| P2 | `_posts/2022-05-28-gravacao-do-webinar-hl7-portugal-semantica-clinica-para-nao-clinicos.md:21`: `[embed]<https://youtu.be/PT5gdRXlMps[/embed>]` | Remover resíduos do shortcode WordPress e usar ligação válida `https://youtu.be/PT5gdRXlMps` ou embed acessível. | Link abre o vídeo esperado e não mostra shortcode. Equipa web. |
+| P2 | `_data/direcao.yml:114` e `pages/direcao.md:83`: LinkedIn vazio de Fernando Zenha gera `href=""` porque Liquid considera string vazia verdadeira | Testar valor contra `blank` antes de criar a âncora; preencher URL apenas se confirmada. | Não há href vazio na Direção. Equipa web. |
+| P2 | `pages/recursos/oid.md:241`: `http://www.alvestrand.no/objectid/` respondeu 404 | Confirmar destino atual no site do autor e substituir ou remover a referência. | Destino revisto, HTTP válido e conteúdo pertinente. Editor técnico. |
+| P2 | Post `2022-11-03-ultima-sessao-dos-hof-teve-lugar-em-lisboa-a-27-de-outubro` → `https://www.hospitalsonfhir.eu/presentations`, HTTP 404 | Localizar apresentação no arquivo oficial ou assinalar como ligação histórica indisponível. | Link funcional ou indicação editorial explícita. Editor de notícias. |
+| P2 | Post SESARAM → `https://www.jm-madeira.pt/regiao/ver/188435/SESARAM_vence_Premio_de_Interoperabilidade_a_Nivel_Europeu`, HTTP 404 | Procurar URL nova na publicação original; preservar título/data do post. | Referência acessível ou indisponibilidade documentada. Editor de notícias. |
+| P2 | `pages/recursos/oid.md`: oid-info.com resetou ligação, www.oid-info.com sem DNS; justica.gov.pt resposta vazia | Confirmar em navegador antes de alterar/remover. Preferir registos oficiais acessíveis para referências OID. | Revisão humana dos três casos registada. Editor técnico. |
+| P2 | `pages/recursos/ferramentas` e OID: LOINC/HIMSS/IHE/Confluence bloqueiam o teste (403/405) | Verificar manualmente em navegador normal; não substituir por fontes secundárias apenas por bloqueio ao crawler. | Cada destino validado e descrições corretas. Editor técnico. |
+| P2 | Formulários Google, newsletter e WhatsApp respondem ao GET; não foram submetidos | Testar inscrição/consentimento, submissão, receção e tratamento com identidade de teste autorizada; testar convite WhatsApp. | Fluxos completos confirmados, sem contaminar listas reais. Direção/operações. |
+| P3 | Referências HTTP em OID e notícias históricas | Substituir por HTTPS onde houver destino equivalente verificado; não alterar canonical FHIR por pesquisa/substituição global. | Sem downgrades desnecessários; contexto histórico preservado. Equipa web. |
+
+As 11 ligações de guias GitHub Pages presentes no website, incluindo ADR, obs, core e portal webroot, responderam **200**. A auditoria não encontrou motivo HTTP para as remover.
+
+### Layout, navegação e acessibilidade
+
+O Chrome isolado percorreu todas as páginas a **1440 e 390 px**: **126 verificações**, sem exceções JavaScript capturadas. A segunda passagem, com assets corretamente servidos na raiz, é a evidência válida; a passagem inicial com CSS fora da raiz foi descartada. Há **1 overflow a desktop**, na página OID (`scrollWidth 1459 > innerWidth 1440`). A 390 px não houve overflow de página nos pontos medidos. O menu móvel abriu e passou `aria-expanded` a `true`; o skip link recebeu foco visível. Evidência: qa/website-browser-audit.json (no pacote de revisão de 04.12.2026), qa/website-details.json (no pacote de revisão de 04.12.2026).
+
+| Prioridade | Evidência | Alteração proposta / aceitação |
+|---|---|---|
+| P2 | OID, segundo exemplo de código CDA em `pages/recursos/oid.md` (linha extensa `<id ...>`), caixa até x=1459 | Conter overflow no bloco `pre` ou quebrar linha preservando significado; `scrollWidth <= innerWidth` a 1440, 1024, 768 e 390. |
+| P2 | `_posts/2022-10-26-gravacao-ja-disponivel.md:19` contém h1 próprio além do título do layout | Passar esse título interno a h2 ou parágrafo apropriado; um único h1 no HTML final. |
+| P2 | Uma imagem WordPress falhou numa passagem no navegador na notícia do webinar ByMe (20 de outubro), `.../2022/10/Capturar-1.jpg`; carregou na repetição final | Migrar original local e confirmar imagem real em navegador. Comportamento intermitente não demonstra ausência definitiva no servidor; a passagem final não registou imagens partidas. |
+| P3 | Fotos da Direção e miniaturas de notícias têm `alt=""` | Não são automaticamente erros: o nome/título adjacente pode tornar a imagem redundante. Rever semanticamente; descrever só imagens informativas que acrescentam conteúdo. Evitar duplicar nomes no leitor de ecrã. |
+| P2 | Menus de desktop usam submenus; nesta ronda foi confirmado menu móvel e foco inicial, não toda a sequência de teclado/leitor de ecrã | Percorrer todos os submenus com Tab/Shift+Tab, foco visível, touch e leitor de ecrã antes do lançamento. Não há certificação WCAG nesta auditoria. |
+
+Capturas revistas: home desktop (no pacote de revisão de 04.12.2026), home móvel (no pacote de revisão de 04.12.2026), Direção (no pacote de revisão de 04.12.2026), OID desktop (no pacote de revisão de 04.12.2026). Também existem capturas de Contactos e Especificações em `qa/`.
+
+### Conteúdo, erros e gralhas
+
+| Prioridade | Local | O que falta / proposta |
+|---|---|---|
+| P1 | `pages/recursos/publicacoes-interoperabilidade.md:12–14` | Três títulos sem links nem evidência de existência (maturidade hospitalar, governance, relatório anual). Confirmar publicações reais e fontes ou retirar a lista provisória. |
+| P2 | `_data/documentos_publicos.yml` | Último relatório de atividades/contas listado é 2022; falta ata AG11 e documentos de 2023 em diante. Direção deve confirmar disponibilidade, sem inventar relatórios. |
+| P2 | `pages/documentos-publicos.md:7` | Descrição promete estatutos, que não estão listados. Regulamento PDF existe mas não é listado. Acrescentar documentos confirmados ou ajustar descrição; não equiparar estatutos a regulamento. |
+| P2 | Documentos técnicos e processo de publicação | Confirmar títulos/datas dos PDFs e descrições de apreciação pública/reconciliação; definir P5/HLTSYS e estado editorial dos IGs. São decisões institucionais, não inferíveis de package-list. |
+| P2 | `_posts/2026-12-03-lancamento-do-site.md:3–4,17` | Nome do ficheiro diz dezembro, mas data e revisão dizem **21.07.2026**, e texto anuncia “Hoje lançamos”. Confirmar data e se a notícia deve existir antes do lançamento. Jekyll usa a data do front matter, por isso aparece em julho. |
+| P3 | `_posts/2021-03-20-eleicoes-e-assembleia-geral.md:19` | “um assembleia geral” → “uma assembleia geral”. A data do texto (23.03) é posterior ao nome do ficheiro (20.03): confirmar cronologia, sem a reescrever por suposição. |
+| P3 | `pages/contactos.md:6` | Metadescrição promete formulário de pedido de informação, mas página oferece apenas email. Retirar promessa ou acrescentar formulário aprovado. |
+| P3 | `pages/recursos/apresentacoes.md:39` | “(English)” → “(inglês)” nas legendas editoriais. Preservar títulos originais das apresentações. |
+| P3 | OID | “International Telecommunications Union” → nome oficial “International Telecommunication Union”; avaliar “exemplo recente” sem data e uniformizar datas da tabela. Confirmar tecnicamente atribuições das autoridades nas linhas ICD; não corrigir terminologias por intuição. |
+| P3 | Notícias históricas e legais | Há “da HL7 Portugal”, “100€”, “Maio”, etc. Posts importados e textos legais têm regra de preservação; não são alvo de substituição automática. Registar revisão editorial se autorizada. |
+| P2 | `pages/privacy-notice.md:11,28,32` | Título interno “Privacy Notice” e contacto `info@hl7.pt`, diferente de `geral@hl7.pt` nas outras páginas. Pode ser intencional; responsável institucional deve validar adequação aos formulários/newsletter e contactos. Texto legal não foi editado, nem foi emitido parecer jurídico. |
+| P3 | `TODO.md`, secção Imagens | Completar imagens dos posts quando os originais/licenças estiverem disponíveis; não usar fotografias inventadas como evidência de eventos. Confirmar o título da homepage já escolhido. |
+
+### Ficheiros publicados e manutenção
+
+| Prioridade | Evidência | O que fazer / aceitação |
+|---|---|---|
+| P2 | Build contém `README.md`, `IMPLEMENTACAO.md`, `assets/docs/publicos/README.md` e `assets/images/socios/README.md` | Excluir documentação interna do artefacto público; atualizar docs que ainda falam do carrossel. Confirmar quais README são realmente para publicar. |
+| P2 | `assets/css/main.css` e `main.scss` produzem o mesmo destino | Escolher fonte de CSS e eliminar a colisão mediante aprovação; verificar conteúdo de `main.css` gerado. Não foi removido nenhum ficheiro. |
+| P3 | `assets/images/wf-fhir-process.png` sem uso, já registado no TODO | Remover só após aprovação para limpeza; não bloqueia funcionamento. |
+| P1 | Migração WordPress → site estático | Preparar mapa de URLs antigas e redirects/arquivo (posts, `/wp-content`, OID, recursos), backup e rollback do site anterior. Sem testar o destino final e os redirects não há prova de migração concluída. |
+
+### Ordem de resolução proposta
+
+1. Direção confirma domínio, documentos reservados/públicos, publicações e notícia de lançamento.
+2. Equipa web migra assets WordPress, define mapa de redirects e corrige destinos malformados/vazios/404 confirmados.
+3. Corrige overflow OID, hierarquia de título, metadados e ficheiros indevidamente publicados.
+4. Executa build no destino final, navegação desktop/móvel/teclado e testes completos de inscrição/newsletter com destinatário autorizado.
+5. Revê os resultados e aprova a publicação. O sucesso do build não substitui estas verificações.

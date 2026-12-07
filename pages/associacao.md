@@ -17,7 +17,7 @@ intro: Informações de adesão e acesso a documentos para sócios.
 
   <article class="card">
     <h2>Documentos para sócios</h2>
-    <p>Num espaço SharePoint reservado a sócios. Se não tiver acesso, pode pedi-lo na própria pasta.</p>
+    <p>Num espaço SharePoint reservado a sócios. Se não tiver acesso, <a href="{{ site.data.community.acesso_socios | escape }}" target="_blank" rel="noopener noreferrer">peça acesso aos documentos de sócios</a>: receberá um convite no email que indicar.</p>
     <ul>
       {% for pasta in site.data.documentos_publicos.socios %}
       <li><a href="{{ pasta.link | escape }}" target="_blank" rel="noopener noreferrer">{{ pasta.nome }}</a></li>

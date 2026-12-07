@@ -54,7 +54,7 @@ intro: Convocatórias e documentos técnicos do HL7 Portugal.
 
 <section class="link-section" aria-labelledby="docs-socios">
   <h2 id="docs-socios">Documentos para sócios</h2>
-  <p class="link-section-note">Disponíveis apenas para sócios, no SharePoint do HL7 Portugal. Se não tiver acesso, pode pedi-lo na própria pasta.</p>
+  <p class="link-section-note">Disponíveis apenas para sócios, no SharePoint do HL7 Portugal. Se não tiver acesso, <a href="{{ site.data.community.acesso_socios | escape }}" target="_blank" rel="noopener noreferrer">peça acesso aos documentos de sócios</a>: receberá um convite no email que indicar.</p>
   <ul class="doc-list">
     {% for pasta in site.data.documentos_publicos.socios %}
     <li><a class="doc-title" href="{{ pasta.link | escape }}" target="_blank" rel="noopener noreferrer">{{ pasta.nome }} <span class="doc-format">(SharePoint)</span></a></li>

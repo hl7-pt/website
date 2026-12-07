@@ -1,10 +1,11 @@
 # Preencher os destinos novos após ensaio de ponta a ponta.
 adesao:
   atual: "https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog"
-  validado:
+  validado: "https://n8n.hl7.pt/form/candidatura-socio"
 newsletter:
   atual: "https://hl7.us21.list-manage.com/subscribe?u=e28bd3d319c9a7ee887d6a8e7&id=5b73a4b591"
   validado: "https://ee8c68af.sibforms.com/serve/MUIFAJ-OOUa8xM-lZRdC9P7foGo5l1HW3WNO1vDbURjodVmld6Zz0JVTzPm8zXSAyodYE-20q3oPtZHd3BoVUdqZ7B1hJEIv2O2dwGgOV5N7CPTaUSulQIybuNY6fOFOpqGoXQY2xEPbDMukCyWKqgN2BIHMyDEQmdRBWDKVvIYyI5Br5bAvQJ2URMmigVX-oW0U4HYlCr6ncIis"
+acesso_socios: "https://n8n.hl7.pt/form/acesso-socios"
 whatsapp:
   atual: "https://chat.whatsapp.com/BWXVMwO1Z2pBI2gXAzH4S5"
   validado:

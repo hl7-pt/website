@@ -9,7 +9,7 @@ author_login: sara.cacador
 categories:
 - Eventos
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2024/04/Post-Linkedin-e1713348714700.png
+image: /assets/images/posts/wp-2024-04-Post-Linkedin-e1713348714700.png
 excerpt: ''
 wordpress_post_id: '3078'
 wordpress_slug: webinar-partilha-de-conhecimento-estrategias-de-troca-de-dados-para-uma-maternidade-responsiva

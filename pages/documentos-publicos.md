@@ -3,9 +3,9 @@ layout: page
 title: Documentos públicos
 permalink: /pages/documentos-publicos/
 description: >-
-  Documentos públicos do HL7 Portugal: atas de assembleia, relatórios de
-  atividade, estatutos e demais materiais produzidos pela associação.
-intro: Relatórios, atas e pareceres do HL7 Portugal.
+  Documentos públicos do HL7 Portugal: convocatórias das assembleias gerais
+  e documentos técnicos. Relatórios e atas estão disponíveis para sócios.
+intro: Convocatórias e documentos técnicos do HL7 Portugal.
 ---
 
 {% for secao in site.data.documentos_publicos.secoes %}
@@ -13,6 +13,26 @@ intro: Relatórios, atas e pareceres do HL7 Portugal.
   <h2 id="docs-{{ forloop.index }}">{{ secao.titulo }}</h2>
   <p class="link-section-note">{{ secao.descricao }}</p>
   <ul class="doc-list">
+    {% if secao.convocatorias %}
+    {% assign chaves = "" | split: "" %}
+    {% for f in site.static_files %}
+      {% if f.path contains '/assets/docs/publicos/AG-' and f.name contains '-convocatoria' and f.extname == '.pdf' %}
+        {% assign partes = f.name | split: '-' %}
+        {% assign numero = partes[1] | prepend: '0000' | slice: -4, 4 %}
+        {% assign chave = numero | append: '|' | append: f.path | append: '|' | append: partes[1] | append: '|' | append: partes[2] %}
+        {% assign chaves = chaves | push: chave %}
+      {% endif %}
+    {% endfor %}
+    {% assign chaves = chaves | sort | reverse %}
+    {% for chave in chaves %}
+      {% assign c = chave | split: '|' %}
+      {% assign d = c[3] %}
+    <li>
+      <a class="doc-title" href="{{ c[1] | relative_url }}" target="_blank" rel="noopener noreferrer">Convocatória da assembleia geral n.º {{ c[2] }} <span class="doc-format">(PDF)</span></a>
+      <span class="doc-date">{{ d | slice: 6, 2 }}.{{ d | slice: 4, 2 }}.{{ d | slice: 0, 4 }}</span>
+    </li>
+    {% endfor %}
+    {% endif %}
     {% for doc in secao.documentos %}
     <li>
       {% if doc.anexos %}
@@ -31,3 +51,14 @@ intro: Relatórios, atas e pareceres do HL7 Portugal.
   </ul>
 </section>
 {% endfor %}
+
+<section class="link-section" aria-labelledby="docs-socios">
+  <h2 id="docs-socios">Documentos para sócios</h2>
+  <p class="link-section-note">Disponíveis apenas para sócios, no SharePoint do HL7 Portugal. Se não tiver acesso, pode pedi-lo na própria pasta.</p>
+  <ul class="doc-list">
+    {% for pasta in site.data.documentos_publicos.socios %}
+    <li><a class="doc-title" href="{{ pasta.link | escape }}" target="_blank" rel="noopener noreferrer">{{ pasta.nome }} <span class="doc-format">(SharePoint)</span></a></li>
+    {% endfor %}
+  </ul>
+  <p>Ainda não é sócio? Consulte a página <a href="{{ '/pages/associacao/' | relative_url }}">Associação</a>.</p>
+</section>

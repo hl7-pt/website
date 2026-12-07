@@ -2,21 +2,21 @@
   canal: Por email
   texto: Receba notícias, webinars, eventos e publicações de interoperabilidade diretamente no seu email.
   botao: Subscrever newsletter
-  link: https://hl7.us21.list-manage.com/subscribe?u=e28bd3d319c9a7ee887d6a8e7&id=5b73a4b591
+  destino: newsletter
   externo: true
 
 - titulo: Junte-se à conversa
   canal: No WhatsApp
   texto: Entre no grupo da comunidade para acompanhar novidades, formação e discussões técnicas.
   botao: Entrar no WhatsApp
-  link: https://chat.whatsapp.com/BWXVMwO1Z2pBI2gXAzH4S5
+  destino: whatsapp
   externo: true
 
 - titulo: Torne-se sócio
   canal: Inscrição de sócio
   texto: Participe em grupos de trabalho, tenha acesso prioritário a eventos e acelere projetos de interoperabilidade.
   botao: Abrir formulário de inscrição
-  link: https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog
+  destino: adesao
   externo: true
   destaque: true
   secundario_texto: Ver vantagens e quotas

@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Uncategorized
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2022/10/Capturar.jpg
+image: /assets/images/posts/wp-2022-10-Capturar.jpg
 excerpt: ''
 wordpress_post_id: '2766'
 wordpress_slug: hl7-fhir-and-the-future-of-global-health-webinar-gratuito

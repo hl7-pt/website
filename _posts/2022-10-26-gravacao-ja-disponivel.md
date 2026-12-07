@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Eventos
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2022/10/Minimalist-Business-Talk-LinkedIn-Post-10-e1666816868578.png
+image: /assets/images/posts/wp-2022-10-Minimalist-Business-Talk-LinkedIn-Post-10-e1666816868578.png
 excerpt: ''
 wordpress_post_id: '2785'
 wordpress_slug: gravacao-ja-disponivel
@@ -16,7 +16,7 @@ wordpress_status: publish
 wordpress_link: https://www.hl7.pt/gravacao-ja-disponivel/
 ---
 
-<h1 class="style-scope ytd-watch-metadata">Webinar HL7 Portugal - Introdução aos conceitos IHE e interoperabilidade com a ByMe</h1>
+<h2>Webinar HL7 Portugal - Introdução aos conceitos IHE e interoperabilidade com a ByMe</h2>
 Visualize a gravação em:
 
 https://www.youtube.com/watch?v=DBdcpR7IO3c

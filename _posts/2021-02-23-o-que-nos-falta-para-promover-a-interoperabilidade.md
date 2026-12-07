@@ -8,7 +8,7 @@ author_login: pauloalves_5m7gh4tn
 categories:
 - Eventos
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2019/07/Verde-Fotografia-Festa-Verao-Post-Facebook-5.png
+image: /assets/images/posts/wp-2019-07-Verde-Fotografia-Festa-Verao-Post-Facebook-5.png
 excerpt: No dia 5 de Março, não perca a oportunidade de participar no webinar interativo
   "O que precisamos e nos falta para a promoção e adoção de interoperabilidade na
   saúde".

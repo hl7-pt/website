@@ -10,7 +10,7 @@ categories:
 tags:
 - AG
 - Assembleia Geral
-image: https://www.hl7.pt/wp-content/uploads/2021/04/cropped-HL7-logo.png
+image: /assets/images/posts/wp-2021-04-cropped-HL7-logo.png
 excerpt: ''
 wordpress_post_id: '1565'
 wordpress_slug: convocatoria-assembleia-geral-8
@@ -26,8 +26,8 @@ wordpress_link: https://www.hl7.pt/convocatoria-assembleia-geral-8/
 <p></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:file {"id":1567,"href":"https://www.hl7.pt/wp-content/uploads/2021/11/AG-8-20211026-convocatoria-assinada.pdf","displayPreview":false} -->
-<div class="wp-block-file"><a href="https://www.hl7.pt/wp-content/uploads/2021/11/AG-8-20211026-convocatoria-assinada.pdf">AG-8-20211026-convocatoria-assinada</a><a href="https://www.hl7.pt/wp-content/uploads/2021/11/AG-8-20211026-convocatoria-assinada.pdf" class="wp-block-file__button" download>Download</a></div>
+<!-- wp:file {"id":1567,"href":"/assets/docs/publicos/AG-8-20211026-convocatoria-assinada.pdf","displayPreview":false} -->
+<div class="wp-block-file"><a href="/assets/docs/publicos/AG-8-20211026-convocatoria-assinada.pdf">AG-8-20211026-convocatoria-assinada</a><a href="/assets/docs/publicos/AG-8-20211026-convocatoria-assinada.pdf" class="wp-block-file__button" download>Download</a></div>
 <!-- /wp:file -->
 
 <!-- wp:paragraph -->

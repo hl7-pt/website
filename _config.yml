@@ -55,3 +55,8 @@ exclude:
   - TODO.md
   - node_modules
   - vendor
+  - old
+  - README.md
+  - IMPLEMENTACAO.md
+  - assets/docs/publicos/README.md
+  - assets/images/socios/README.md

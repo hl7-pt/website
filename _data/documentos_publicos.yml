@@ -1,63 +1,25 @@
 # Documentos públicos (pages/documentos-publicos.md).
 # Os PDFs ficam em assets/docs/publicos/.
 # Cada documento tem título e, se tiver, data (aaaa-mm-dd).
-# Um documento com um ficheiro usa "link"; com vários (convocatória e ata) usa "anexos".
+# Um documento com um ficheiro usa "link"; com vários usa "anexos".
+# Relatórios de contas e atas (AG e Conselho Fiscal) estão só no SharePoint
+# para sócios: uma pasta por tipo, cada uma com "Pessoas com acesso existente"
+# e pedidos de acesso ativos.
+
+socios:
+  - nome: Relatórios de atividades e contas
+    link: "https://hl7portugal.sharepoint.com/:f:/r/sites/RecursosScios/Documentos%20Partilhados/Relat%C3%B3rios%20Atividade%20e%20de%20Contas?d=w0559de4d7a7d4fb3a8b830fab99a611c&csf=1&web=1&e=vVNLbf"
+  - nome: Atas das assembleias gerais
+    link: "https://hl7portugal.sharepoint.com/:f:/r/sites/RecursosScios/Documentos%20Partilhados/Assembleia%20Geral?d=wb0ebb3e4cffe490d81f97307d8212cda&csf=1&web=1&e=385imw"
+  - nome: Atas do Conselho Fiscal
+    link: "https://hl7portugal.sharepoint.com/:f:/r/sites/RecursosScios/Documentos%20Partilhados/Conselho%20Fiscal?d=w91716bc199e544c1ac83056a017897ee&csf=1&web=1&e=5xD2Sw"
 
 secoes:
-  - titulo: Relatórios de atividades e contas
-    descricao: Relatórios anuais da associação.
-    documentos:
-      - titulo: Relatório de atividades e contas 2022
-        link: /assets/docs/publicos/HL7PT_RAC_2022_vf2.pdf
-      - titulo: Relatório de atividades e contas 2021
-        link: /assets/docs/publicos/HL7PT_RAC_2021_vf.pdf
-      - titulo: Relatório de atividades e contas 2020
-        link: /assets/docs/publicos/HL7PT_RAC_2020_vf.pdf
-      - titulo: Relatório de atividades e contas 2019
-        link: /assets/docs/publicos/HL7PT_RAC_2019_v1.pdf
-      - titulo: Relatório de atividades e contas 2018
-        link: /assets/docs/publicos/HL7PT_RAC_2018_v1.pdf
-      - titulo: Relatório de atividades e contas 2017
-        link: /assets/docs/publicos/HL7PT_RAC_2017_vf.pdf
-
   - titulo: Assembleia Geral
-    descricao: Convocatórias e atas das assembleias gerais.
-    documentos:
-      - titulo: Assembleia geral n.º 11
-        data: 2024-03-14
-        anexos:
-          - nome: Convocatória
-            link: /assets/docs/publicos/AG-11-20240314-convocatoria_signed.pdf
-      - titulo: Assembleia geral n.º 10
-        data: 2023-03-09
-        anexos:
-          - nome: Convocatória
-            link: /assets/docs/publicos/AG-10-20230309-convocatoria.pdf
-          - nome: Ata
-            link: /assets/docs/publicos/AG-10-20230309-ata-v2_signed_signed.pdf
-      - titulo: Assembleia geral n.º 9
-        data: 2023-02-09
-        anexos:
-          - nome: Convocatória
-            link: /assets/docs/publicos/AG-9-20230209-convocatoria-1.pdf
-          - nome: Ata
-            link: /assets/docs/publicos/AG-9-20230209-ata.pdf
-
-  - titulo: Conselho Fiscal
-    descricao: Atas das reuniões do conselho fiscal.
-    documentos:
-      - titulo: Ata da reunião n.º 13
-        data: 2025-06-16
-        link: /assets/docs/publicos/CF-13-20250616.pdf
-      - titulo: Ata da reunião n.º 12
-        data: 2024-12-16
-        link: /assets/docs/publicos/CF-12-20241216_signed3.pdf
-      - titulo: Ata da reunião n.º 11
-        data: 2024-06-18
-        link: /assets/docs/publicos/CF-11-20240618_signed_signed.pdf
-      - titulo: Ata da reunião n.º 10
-        data: 2023-12-18
-        link: /assets/docs/publicos/CF-10-20231218_signed3.pdf
+    descricao: Convocatórias das assembleias gerais.
+    # Lista gerada a partir dos PDFs em assets/docs/publicos/ com o nome
+    # AG-<n.º>-<aaaammdd>-convocatoria....pdf. Basta adicionar o ficheiro.
+    convocatorias: true
 
   - titulo: Documentos técnicos
     descricao: Pareceres e documentos técnicos do HL7 Portugal.

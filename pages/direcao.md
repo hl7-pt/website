@@ -19,7 +19,7 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
         <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="" loading="lazy">
         <h3>{{ membro.nome }}</h3>
         <p>{{ membro.cargo }}</p>
-        {% if membro.linkedin %}
+        {% if membro.linkedin and membro.linkedin != "" %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         {% endif %}
       </article>
@@ -33,7 +33,7 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
         <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="" loading="lazy">
         <h3>{{ membro.nome }}</h3>
         <p>{{ membro.cargo }}</p>
-        {% if membro.linkedin %}
+        {% if membro.linkedin and membro.linkedin != "" %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         {% endif %}
       </article>
@@ -47,7 +47,7 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
         <img class="member-photo" src="{{ membro.foto | default: '/assets/images/member-placeholder.svg' | relative_url }}" alt="" loading="lazy">
         <h3>{{ membro.nome }}</h3>
         <p>{{ membro.cargo }}</p>
-        {% if membro.linkedin %}
+        {% if membro.linkedin and membro.linkedin != "" %}
           <p><a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         {% endif %}
       </article>
@@ -62,7 +62,7 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
     {% for membro in site.data.direcao.antiga.membros %}
       <li>
         <strong>{{ membro.nome }}</strong> - {{ membro.cargo }}
-        {% if membro.linkedin %}
+        {% if membro.linkedin and membro.linkedin != "" %}
           (<a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>)
         {% endif %}
       </li>
@@ -77,7 +77,7 @@ intro: "Órgãos sociais atuais e mandatos anteriores."
     {% for membro in site.data.direcao.sample_menor.membros %}
       <li>
         <strong>{{ membro.nome }}</strong> - {{ membro.cargo }}
-        {% if membro.linkedin %}
+        {% if membro.linkedin and membro.linkedin != "" %}
           (<a href="{{ membro.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>)
         {% endif %}
       </li>

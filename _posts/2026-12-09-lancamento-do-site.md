@@ -1,7 +1,7 @@
 ---
 title: Lançamento do novo site da associação
-date: 2026-07-21
-last_modified_at: 2026-07-21
+date: 2026-12-09
+last_modified_at: 2026-12-09
 author: Equipa HL7 Portugal
 category: notícias
 tags:
@@ -9,7 +9,7 @@ tags:
   - website
 revisions:
   - version: 1
-    date: 2026-07-21
+    date: 2026-12-09
     summary: Publicação inicial da notícia
     editor: Equipa HL7 Portugal
 ---

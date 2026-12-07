@@ -8,7 +8,7 @@ author_login: jalmeida
 categories:
 - Crónica
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2024/02/DALL·E-2024-02-12-11.32.55-Recreate-the-digital-healthcare-ecosystem-visualization-with-the-interoperability-between-openEHR-and-FHIR-systems-ensuring-the-correct-spelling-of-_.webp
+image: /assets/images/posts/wp-2024-02-DALL·E-2024-02-12-11.32.55-Recreate-the-digital-healthcare-ecosystem-visualization-with-the-interoperability-between-openEHR-and-FHIR-systems-ensuring-the-correct-spelling-of-_.webp
 excerpt: ''
 wordpress_post_id: '3035'
 wordpress_slug: cronica-janeiro-2024

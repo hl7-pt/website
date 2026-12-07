@@ -20,9 +20,9 @@ Durante 2023, o HL7 Portugal, juntamente com a e-MAIS, comentou as duas especifi
 
 Deste modo, foram criados dois documentos que podem consultar:
 
-<a href="https://www.hl7.pt/wp-content/uploads/2023/12/Comentario_ET_RSE_HL7PT_eMAIS-1.pdf">Comentário_ET_RSE_HL7PT_eMAIS</a>
+<a href="/assets/docs/publicos/Comentario_ET_RSE_HL7PT_eMAIS-1.pdf">Comentário_ET_RSE_HL7PT_eMAIS</a>
 
-<a href="https://www.hl7.pt/wp-content/uploads/2023/12/comentario-ET-RSE_consulta-publica-2-1.pdf">Comentário_ET_RSE_HL7PT_eMAIS 2</a>
+<a href="/assets/docs/publicos/comentario-ET-RSE_consulta-publica-2-1.pdf">Comentário_ET_RSE_HL7PT_eMAIS 2</a>
 
 &nbsp;
 

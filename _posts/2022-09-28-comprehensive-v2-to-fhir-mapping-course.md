@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Eventos
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2022/09/V2-to-FHIR-Mapping.jpg
+image: /assets/images/posts/wp-2022-09-V2-to-FHIR-Mapping.jpg
 excerpt: ''
 wordpress_post_id: '2752'
 wordpress_slug: comprehensive-v2-to-fhir-mapping-course

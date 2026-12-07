@@ -15,7 +15,7 @@ intro: Apresentações, webinars e materiais de eventos do HL7 Portugal.
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>Introdução ao IHE e à Interoperabilidade na ByMe | 20 de outubro de 2022</h2>
-  <p>Apresentação: <a href="https://www.hl7.pt/wp-content/uploads/2022/10/Introduction-to-IHE-PT-v2.pdf" target="_blank" rel="noopener noreferrer">Introdução ao IHE e à Interoperabilidade na ByMe</a></p>
+  <p>Apresentação: <a href="/assets/docs/apresentacoes/Introduction-to-IHE-PT-v2.pdf" target="_blank" rel="noopener noreferrer">Introdução ao IHE e à Interoperabilidade na ByMe</a></p>
   <p>Vídeo: <a href="https://www.youtube.com/watch?v=DBdcpR7IO3c" target="_blank" rel="noopener noreferrer">Gravação do evento</a></p>
   <p>Por: Antonio Martins e Francisco Zenha (ByMe)</p>
 </article>
@@ -28,33 +28,33 @@ intro: Apresentações, webinars e materiais de eventos do HL7 Portugal.
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>FHIR Implementation Guides | março de 2022</h2>
-  <p>Apresentação: <a href="https://www.hl7.pt/wp-content/uploads/2022/03/FHIR-Implementation-Guides-20220310.pdf" target="_blank" rel="noopener noreferrer">FHIR Implementation Guides</a></p>
+  <p>Apresentação: <a href="/assets/docs/apresentacoes/FHIR-Implementation-Guides-20220310.pdf" target="_blank" rel="noopener noreferrer">FHIR Implementation Guides</a></p>
   <p>Vídeo: <a href="https://www.youtube.com/watch?v=AELsrz7CI3w" target="_blank" rel="noopener noreferrer">Gravação do evento</a></p>
-  <p>Conclusões: <a href="https://www.hl7.pt/wp-content/uploads/2022/04/HL7-FHIR-Implementation-Guides-conclusoes.pdf" target="_blank" rel="noopener noreferrer">HL7 FHIR Implementation Guides – conclusões</a></p>
+  <p>Conclusões: <a href="/assets/docs/apresentacoes/HL7-FHIR-Implementation-Guides-conclusoes.pdf" target="_blank" rel="noopener noreferrer">HL7 FHIR Implementation Guides – conclusões</a></p>
   <p>Por: João Almeida</p>
 </article>
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>Importância da interoperabilidade nos Sistemas de Informação na Saúde | fevereiro de 2022</h2>
-  <p>Apresentação: <a href="https://www.hl7.pt/wp-content/uploads/2022/03/HL7_Org_and_Process_Introduction_2022_v3.pdf" target="_blank" rel="noopener noreferrer">HL7 International – Organization, Process and Governance</a> (English)</p>
+  <p>Apresentação: <a href="/assets/docs/apresentacoes/HL7_Org_and_Process_Introduction_2022_v3.pdf" target="_blank" rel="noopener noreferrer">HL7 International – Organization, Process and Governance</a> (inglês)</p>
   <p>Vídeo: <a href="https://www.youtube.com/watch?v=A_nTid1Okyo" target="_blank" rel="noopener noreferrer">Gravação do evento</a></p>
   <p>Por: António Martins</p>
 </article>
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>A saúde da partilha de dados – O estado da nação | dezembro de 2021</h2>
-  <p>Apresentação: <a href="https://www.hl7.pt/wp-content/uploads/2021/12/Saude-da-partilha-de-dados-jpeg.pdf" target="_blank" rel="noopener noreferrer">A saúde da partilha de dados – O estado da nação</a></p>
+  <p>Apresentação: <a href="/assets/docs/apresentacoes/Saude-da-partilha-de-dados-jpeg.pdf" target="_blank" rel="noopener noreferrer">A saúde da partilha de dados – O estado da nação</a></p>
   <p>Vídeo: <a href="https://www.youtube.com/watch?v=_bTcS10m5NU" target="_blank" rel="noopener noreferrer">Gravação do evento</a></p>
-  <p>Conclusões: <a href="https://www.hl7.pt/wp-content/uploads/2022/03/HL7PT_Webinar_Dez21_Paper_Conclusoes_v4.pdf" target="_blank" rel="noopener noreferrer">White paper</a></p>
+  <p>Conclusões: <a href="/assets/docs/apresentacoes/HL7PT_Webinar_Dez21_Paper_Conclusoes_v4.pdf" target="_blank" rel="noopener noreferrer">White paper</a></p>
 </article>
 
 <article class="card" style="margin-top: 1.5rem;">
   <h2>Outras apresentações de referência</h2>
   <ul>
-    <li><a href="https://www.hl7.pt/wp-content/uploads/2021/12/Interoperabilidade-apah-2021-jpeg.pdf" target="_blank" rel="noopener noreferrer">9ª Conferência de Valor (APAH) – A importância dos standards em interoperabilidade</a></li>
-    <li><a href="https://www.hl7.pt/wp-content/uploads/2021/12/HL7pt-o-que-precisamos-20210305-v9-jpeg.pdf" target="_blank" rel="noopener noreferrer">O que nos falta para a promoção e adoção de interoperabilidade na saúde</a></li>
-    <li><a href="https://www.hl7.pt/wp-content/uploads/2021/12/APAH-2020-ApresentacaoHL7Portugal-jpeg.pdf" target="_blank" rel="noopener noreferrer">HL7PT e iniciativas (8ª Conferência de Valor)</a></li>
-    <li><a href="https://www.hl7.pt/wp-content/uploads/2021/12/Interoperabilidade-APAH-2020-v4-jpeg.pdf" target="_blank" rel="noopener noreferrer">Interoperabilidade explicada (8ª Conferência de Valor)</a></li>
-    <li><a href="https://www.hl7.pt/wp-content/uploads/2021/12/HL7-Portugal-20190321-v5-jpeg.pdf" target="_blank" rel="noopener noreferrer">Interoperabilidade na saúde – adoção de standards (eHealthSummit 2019)</a></li>
+    <li><a href="/assets/docs/apresentacoes/Interoperabilidade-apah-2021-jpeg.pdf" target="_blank" rel="noopener noreferrer">9ª Conferência de Valor (APAH) – A importância dos standards em interoperabilidade</a></li>
+    <li><a href="/assets/docs/apresentacoes/HL7pt-o-que-precisamos-20210305-v9-jpeg.pdf" target="_blank" rel="noopener noreferrer">O que nos falta para a promoção e adoção de interoperabilidade na saúde</a></li>
+    <li><a href="/assets/docs/apresentacoes/APAH-2020-ApresentacaoHL7Portugal-jpeg.pdf" target="_blank" rel="noopener noreferrer">HL7PT e iniciativas (8ª Conferência de Valor)</a></li>
+    <li><a href="/assets/docs/apresentacoes/Interoperabilidade-APAH-2020-v4-jpeg.pdf" target="_blank" rel="noopener noreferrer">Interoperabilidade explicada (8ª Conferência de Valor)</a></li>
+    <li><a href="/assets/docs/apresentacoes/HL7-Portugal-20190321-v5-jpeg.pdf" target="_blank" rel="noopener noreferrer">Interoperabilidade na saúde – adoção de standards (eHealthSummit 2019)</a></li>
   </ul>
 </article>

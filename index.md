@@ -33,12 +33,12 @@ description: >-
     <h1 id="home-title">Saúde que fala a mesma língua.</h1>
     <p class="home-lead">O HL7 Portugal promove os standards HL7 e FHIR em Portugal, com formação, grupos de trabalho e recursos técnicos abertos à comunidade.</p>
     <div class="home-actions">
-      <a class="home-btn home-btn-primary" href="{{ cta_socio.link }}" target="_blank" rel="noopener noreferrer">Tornar-me sócio</a>
+      <a class="home-btn home-btn-primary" href="{{ site.data.community.adesao.validado | default: site.data.community.adesao.atual | escape }}" target="_blank" rel="noopener noreferrer">Tornar-me sócio</a>
       <a class="home-btn home-btn-secondary" href="{{ '/pages/formacao/' | relative_url }}">Ver formação</a>
     </div>
     <ul class="home-channels">
-      {% for cta in cta_outros %}
-        <li><a href="{{ cta.link }}"{% if cta.externo %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ cta.botao }}</a></li>
+      {% for cta in cta_outros %}{% assign destino = site.data.community[cta.destino] %}
+        <li><a href="{{ destino.validado | default: destino.atual | escape }}"{% if cta.externo %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ cta.botao }}</a></li>
       {% endfor %}
     </ul>
   </div>
@@ -159,7 +159,7 @@ description: >-
     <p>Os sócios participam em grupos de trabalho, têm desconto em formação e acompanham de perto a implementação do EHDS. A quota de estudante é de {{ quota_estudante.quota_anual }} € por ano.</p>
   </div>
   <div class="home-actions">
-    <a class="home-btn home-btn-primary" href="{{ cta_socio.link }}" target="_blank" rel="noopener noreferrer">Tornar-me sócio</a>
+    <a class="home-btn home-btn-primary" href="{{ site.data.community.adesao.validado | default: site.data.community.adesao.atual | escape }}" target="_blank" rel="noopener noreferrer">Tornar-me sócio</a>
     <a class="home-btn home-btn-secondary" href="{{ '/pages/anuidades/' | relative_url }}">Ver quotas</a>
   </div>
 </section>

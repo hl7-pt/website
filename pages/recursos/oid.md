@@ -15,7 +15,7 @@ faq:
 
 <article class="card">
   <h2>O que é um OID</h2>
-  <p>Object identifiers (OID) são um mecanismo de identificação normalizado pelo International Telecommunications Union (ITU) e pelo ISO/IEC para designar qualquer objeto, conceito ou "coisa", com um nome global, persistente e não ambíguo.</p>
+  <p>Object identifiers (OID) são um mecanismo de identificação normalizado pelo International Telecommunication Union (ITU) e pelo ISO/IEC para designar qualquer objeto, conceito ou "coisa", com um nome global, persistente e não ambíguo.</p>
   <p>Um OID é criado por uma autoridade de registo, de acordo com a série de normas ISO 9834. Na prática, é um identificador único, com regras simples de criação e gestão.</p>
   <p>Os OIDs são utilizados em documentos e mensagens HL7 para garantir unicidade global de identificadores e para identificar sistemas de vocabulário/terminologias usados em troca de informação clínica.</p>
 
@@ -238,7 +238,7 @@ faq:
   <ul>
     <li><a href="http://www.hl7.org/OID/" target="_blank" rel="noopener noreferrer">HL7 OID Registry</a></li>
     <li><a href="http://www.oid-info.com/" target="_blank" rel="noopener noreferrer">General International OID Registry</a></li>
-    <li><a href="http://www.alvestrand.no/objectid/" target="_blank" rel="noopener noreferrer">Harald Alvestrand - Object Identifiers</a></li>
+    <li><a href="https://www.alvestrand.no/objectid/" target="_blank" rel="noopener noreferrer">Harald Alvestrand - Object Identifiers</a></li>
     <li><a href="https://www.hl7spain.org/oid-de-uso-habitual-en-espana/" target="_blank" rel="noopener noreferrer">HL7 Spain OIDs</a></li>
     <li><a href="https://www.hl7.org.uk/standards/object-identifiers-oids/" target="_blank" rel="noopener noreferrer">HL7 UK OIDs</a></li>
     <li><a href="https://docslib.org/doc/10747911/ehdsi-v3-0-0-rc1-ehealth-dsi-master-value-set-catalogue" target="_blank" rel="noopener noreferrer">eHDSI Master Value Set Catalogue</a></li>

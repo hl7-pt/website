@@ -12,16 +12,16 @@ intro: Informações de adesão e acesso a documentos para sócios.
   <article class="card">
     <h2>Inscrição de sócios</h2>
     <p>Para aderir, preencha o formulário de inscrição. Os valores estão na página <a href="{{ '/pages/anuidades/' | relative_url }}">Quotas</a>.</p>
-    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Abrir formulário de inscrição</a>
+    <a class="btn" href="{{ site.data.community.adesao.validado | default: site.data.community.adesao.atual | escape }}" target="_blank" rel="noopener noreferrer">Abrir formulário de inscrição</a>
   </article>
 
   <article class="card">
-    <h2>Documentos para sócios (Google Drive)</h2>
-    <p>Os links seguintes destinam-se apenas a sócios.</p>
+    <h2>Documentos para sócios</h2>
+    <p>Num espaço SharePoint reservado a sócios. Se não tiver acesso, pode pedi-lo na própria pasta.</p>
     <ul>
-      <li><a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Pasta de atas e documentos internos</a></li>
-      <li><a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Documentação de grupos de trabalho</a></li>
-      <li><a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Materiais reservados da associação</a></li>
+      {% for pasta in site.data.documentos_publicos.socios %}
+      <li><a href="{{ pasta.link | escape }}" target="_blank" rel="noopener noreferrer">{{ pasta.nome }}</a></li>
+      {% endfor %}
     </ul>
   </article>
 </div>

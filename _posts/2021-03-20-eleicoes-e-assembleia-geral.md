@@ -8,7 +8,7 @@ author_login: pauloalves_5m7gh4tn
 categories:
 - Eventos
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2019/07/pexels-element-digital-1550337-scaled.jpg
+image: /assets/images/posts/wp-2019-07-pexels-element-digital-1550337-scaled.jpg
 excerpt: ''
 wordpress_post_id: '341'
 wordpress_slug: eleicoes-e-assembleia-geral

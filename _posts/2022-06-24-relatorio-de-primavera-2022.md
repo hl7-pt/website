@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Uncategorized
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2022/06/Relatorio-de-Primavera-2022-e1656089276831.jpg
+image: /assets/images/posts/wp-2022-06-Relatorio-de-Primavera-2022-e1656089276831.jpg
 excerpt: ''
 wordpress_post_id: '2664'
 wordpress_slug: relatorio-de-primavera-2022

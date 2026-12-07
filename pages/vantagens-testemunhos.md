@@ -37,7 +37,7 @@ intro: O HL7 Portugal reúne prestadores de cuidados de saúde, organismos públ
 
 <article class="card" style="margin-bottom: 2rem;">
   <h2>Quer ser sócio?</h2>
-  <p><a href="{{ '/pages/anuidades/' | relative_url }}">Consulte as quotas</a> e <a href="https://docs.google.com/forms/d/e/1FAIpQLSffs6yDYJ0iy4YSDMzQJH_QMW4KedFqUcM9wPFtAasdXdzXFw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">preencha a ficha de adesão</a>.</p>
+  <p><a href="{{ '/pages/anuidades/' | relative_url }}">Consulte as quotas</a> e <a href="{{ site.data.community.adesao.validado | default: site.data.community.adesao.atual | escape }}" target="_blank" rel="noopener noreferrer">preencha a ficha de adesão</a>.</p>
 </article>
 
 <article class="card">

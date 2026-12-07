@@ -25,8 +25,8 @@ Os dados são conservados apenas pelo período necessário para as finalidades i
 
 ### Direitos
 
-Pode solicitar acesso, retificação ou eliminação dos seus dados através de [info@hl7.pt](mailto:info@hl7.pt).
+Pode solicitar acesso, retificação ou eliminação dos seus dados através de [geral@hl7.pt](mailto:geral@hl7.pt).
 
 ### Contacto para privacidade
 
-- [info@hl7.pt](mailto:info@hl7.pt)
+- [geral@hl7.pt](mailto:geral@hl7.pt)

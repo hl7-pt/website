@@ -13,7 +13,7 @@ tags:
 - ihe
 - mhds
 - pix
-image: https://www.hl7.pt/wp-content/uploads/2023/12/DALL·E-2023-12-28-15.11.48-A-conceptual-artwork-depicting-the-challenges-of-consolidating-health-information-systems.-The-image-shows-a-large-complex-network-of-interconnected-.png
+image: /assets/images/posts/wp-2023-12-DALL·E-2023-12-28-15.11.48-A-conceptual-artwork-depicting-the-challenges-of-consolidating-health-information-systems.-The-image-shows-a-large-complex-network-of-interconnected-.png
 excerpt: ''
 wordpress_post_id: '3025'
 wordpress_slug: um-requisito-para-a-partilha-de-dados-de-utentes-em-saude

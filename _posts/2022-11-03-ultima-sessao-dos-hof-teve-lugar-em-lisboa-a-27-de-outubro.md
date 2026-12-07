@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Uncategorized
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2022/11/logo-fhir-1233_nobg-e1667470005953.png
+image: /assets/images/posts/wp-2022-11-logo-fhir-1233_nobg-e1667470005953.png
 excerpt: ''
 wordpress_post_id: '2793'
 wordpress_slug: ultima-sessao-dos-hof-teve-lugar-em-lisboa-a-27-de-outubro

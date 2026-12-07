@@ -9,7 +9,7 @@ author_login: ana.fraguas
 categories:
 - Eventos
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2022/10/Capturar-1.jpg
+image: /assets/images/posts/wp-2022-10-Capturar-1.jpg
 excerpt: ''
 wordpress_post_id: '2771'
 wordpress_slug: webinar-gratuito-introducao-ao-ihe-e-a-interoperabilidade-com-a-byme-20-de-outubro

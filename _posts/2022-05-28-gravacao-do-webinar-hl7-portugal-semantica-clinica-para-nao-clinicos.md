@@ -18,4 +18,4 @@ wordpress_link: |2-
                   https://www.hl7.pt/gravacao-do-webinar-hl7-portugal-semantica-clinica-para-nao-clinicos/
 ---
 
-[embed]<https://youtu.be/PT5gdRXlMps[/embed>]
+<https://youtu.be/PT5gdRXlMps>

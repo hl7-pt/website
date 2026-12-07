@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Eventos
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2023/01/Capturar1.jpg
+image: /assets/images/posts/wp-2023-01-Capturar1.jpg
 excerpt: ''
 wordpress_post_id: '2831'
 wordpress_slug: proximo-hl7-fhir-intermediate-course-fev-mar-2023

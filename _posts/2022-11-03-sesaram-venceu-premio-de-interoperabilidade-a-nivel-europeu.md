@@ -8,7 +8,7 @@ author_login: ana.fraguas
 categories:
 - Uncategorized
 tags: []
-image: https://www.hl7.pt/wp-content/uploads/2022/11/PT2020_Sesaram_Madeira.jpg
+image: /assets/images/posts/wp-2022-11-PT2020_Sesaram_Madeira.jpg
 excerpt: ''
 wordpress_post_id: '2790'
 wordpress_slug: sesaram-venceu-premio-de-interoperabilidade-a-nivel-europeu

@@ -19,4 +19,4 @@ wordpress_link: "https://www.hl7.pt/%f0%9f%8e%89-parceria-estrategica-entre-e-ma
 
 É com grande entusiasmo que anunciamos a formalização de uma parceria entre a e-MAIS e o HL7 Portugal, duas associações ligadas às Tecnologias de Informação e Comunicação na área da saúde em Portugal. Este acordo visa estabelecer uma cooperação mútua nas áreas de interoperabilidade, competências em saúde digital, formação, certificação de profissionais e sistemas, entre outras iniciativas importantes. Juntos, comprometemo-nos a promover a inovação e a excelência na saúde digital, contribuindo para um sistema de saúde mais integrado e eficiente. Celebramos esta aliança, antecipando os impactos positivos e duradouros na comunidade de saúde e além.
 
-Poderá ver o documento que formaliza a parceria aqui: <a href="https://www.hl7.pt/wp-content/uploads/2024/03/Parceria_emais_hl7pt.pdf">Parceria_emais_hl7pt</a>
+Poderá ver o documento que formaliza a parceria aqui: <a href="/assets/docs/publicos/Parceria_emais_hl7pt.pdf">Parceria_emais_hl7pt</a>

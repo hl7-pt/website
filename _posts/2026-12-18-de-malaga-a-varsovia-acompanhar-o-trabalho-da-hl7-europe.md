@@ -28,6 +28,6 @@ Foram também anunciadas duas datas para 2027:
 A participação nestas iniciativas permite acompanhar o desenvolvimento das especificações europeias e contribuir para o trabalho técnico que suporta a implementação do EHDS.
 
 As apresentações e a gravação da sessão encontram-se disponíveis em:  
-<https://hl7europe.eu/hl7-europe-townhall-from-malaga-to-warsaw/>
+[https://hl7europe.eu/hl7-europe-townhall-from-malaga-to-warsaw/](https://hl7europe.eu/hl7-europe-townhall-from-malaga-to-warsaw/)
 
 \#HL7Portugal #HL7Europe #FHIR #EHDS

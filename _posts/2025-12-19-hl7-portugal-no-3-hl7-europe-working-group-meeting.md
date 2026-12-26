@@ -13,6 +13,7 @@ tags:
 - hl7portugal
 - interoperabilidade
 - saúdedigital
+image: /assets/images/posts/linkedin-2025-12-19-hl7-portugal-no-3-hl7-europe-working-group-meeting.jpg
 ---
 
 🌍 HL7 Portugal presente no 3.º HL7 Europe Working Group Meeting!

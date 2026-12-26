@@ -27,7 +27,8 @@ Pontos em aberto. Os marcados com **[dados]** precisam de informação da direç
 
 ## Imagens
 
-- [ ] Faltam imagens nos posts de dezembro de 2025 a fevereiro de 2026 (vêm do LinkedIn): Europe WGM, Boas Festas 2025, validador v2 atualizado, curso FHIR com desconto, anonimizador (2 posts), guia de identidade do utente. Para as descarregar é preciso permitir downloads automáticos de linkedin.com no Chrome. Outros posts sem imagem: 2021-11-14, 2022-02-10, 2023-12-27, 2024-03-26, 2024-05-02, 2026-06-11, 2026-10-12, 2026-10-24, 2026-12-03.
+- [x] Imagens do LinkedIn acrescentadas a 26.12.2026: Europe WGM, Boas Festas 2025, validador v2 atualizado, anonimizador (2 posts), «FHIR em 60 segundos» #01, Instagram e EU Health Data API.
+- [ ] Posts ainda sem imagem, sem imagem disponível no Buffer: curso FHIR com desconto (2026-01-16), guia de identidade do utente (2026-02-26), 2026-06-11, 2026-10-12, 2026-10-24, 2026-12-09 (2 posts), 2026-12-14, 2026-12-16, os 12 posts de 2024-12-09 a 2025-09-16, e ainda 2021-11-14, 2022-02-10, 2023-12-27, 2024-03-26, 2024-05-02.
 
 ## Técnico
 

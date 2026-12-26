@@ -10,6 +10,7 @@ tags:
 - "fhir"
 - "hl7portugal"
 - "ihe"
+image: /assets/images/posts/linkedin-2026-12-22-o-primeiro-ballot-conjunto-do-guia-eu-health-data-api-desenvolvido.png
 ---
 
 O primeiro ballot conjunto do guia EU Health Data API, desenvolvido pela HL7 Europe e pela IHE-Europe no âmbito da iniciativa EURIDICE, terminou a 30 de abril de 2026.

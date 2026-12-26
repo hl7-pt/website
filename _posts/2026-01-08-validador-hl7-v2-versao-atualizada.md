@@ -10,6 +10,7 @@ tags:
 - hl7portugal
 - hl7v2
 - interoperabilidade
+image: /assets/images/posts/linkedin-2026-01-08-validador-hl7-v2-versao-atualizada.jpg
 ---
 
 🔧 Validador HL7 v2 — versão atualizada

@@ -12,6 +12,7 @@ tags:
 - "hl7portugal"
 - "interoperabilidade"
 - "saúdedigital"
+image: /assets/images/posts/linkedin-2026-12-21-fhir-em-60-segundos-01-o-que-e-o-fhir.png
 ---
 
 FHIR em 60 segundos #01 \| O que é o FHIR?

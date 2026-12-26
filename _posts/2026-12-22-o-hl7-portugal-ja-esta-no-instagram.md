@@ -10,6 +10,7 @@ tags:
 - "hl7portugal"
 - "interoperabilidade"
 - "saúdedigital"
+image: /assets/images/posts/linkedin-2026-12-22-o-hl7-portugal-ja-esta-no-instagram.png
 ---
 
 O HL7 Portugal já está no Instagram.

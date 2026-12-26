@@ -13,6 +13,7 @@ tags:
 - interoperabilidade
 - proteçãodedados
 - saúdedigital
+image: /assets/images/posts/linkedin-2026-02-03-atualizacao-do-anonimizador-hl7-v2.jpg
 ---
 
 🔁 Atualização do Anonimizador de Mensagens HL7 v2 — feita com a comunidade

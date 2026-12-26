@@ -13,6 +13,7 @@ tags:
 - interoperabilidade
 - proteçãodedados
 - saúdedigital
+image: /assets/images/posts/linkedin-2026-01-22-novo-anonimizador-de-mensagens-hl7-v2.jpg
 ---
 
 🔐 Novo Anonimizador de Mensagens HL7 v2 já disponível!
